@@ -1,71 +1,181 @@
 {
-  "generatedAt": "2026-12-02T07:39:53.550Z",
+  "generatedAt": "2026-12-03T09:58:45.317Z",
   "items": [
     {
       "type": "rss",
+      "source": "BBC Sport - Football",
+      "sourceSlug": "bbc-sport-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Pro Ref admits VAR error over Gyokeres handball",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+      "summary": "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres.",
+      "publishedAt": "2026-12-03T09:48:16.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Live. Transfernieuws 3/12: Ngoura maakt de stemmen los",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-03/live-transfernieuws-3-12-ngoura-maakt-de-stemmen-los",
+      "summary": "De transfergeruchten, het laatste transfernieuws en officiële transfers vliegen ons om de oren. Bij Voetbalkrant zetten wij alles voor u op een rijtje zodat u tijdens deze mercato niets hoeft te missen!",
+      "publishedAt": "2026-12-03T09:45:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+      "link": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+      "summary": "It says VAR should have asked for on-field review City wrote to Pro Ref to complain about five decisions Pro Ref has told Manchester City the video assistant referee decision not to recommend an on-field review after a potential handball offence by Arsenal’s Viktor Gyökeres on Sunday was wrong The body which oversees elite refereeing in English football acknowledged that as part of a private response to a letter from City. Gyökeres blocked a goal-bound Josko Gvardiol header in second-half stoppage time with the score 2-2. Continue reading...",
+      "publishedAt": "2026-12-03T09:39:58.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Haaland komt steeds dichter bij Agüero en maakt ook indruk als leider",
+      "link": "https://www.vi.nl/nieuws/haaland-komt-steeds-dichter-bij-aguero-en-maakt-ook-indruk-als-leider",
+      "summary": "Erling Haaland heeft woensdagavond tegen Leeds United weer wat mijlpalen bereikt bij Manchester City. De Noorse spits komt steeds wat dichter in de buurt van het clubrecord van Sergio Agüero. City-manager Enzo Maresca ziet Haaland ook op andere vlakken flinke stappen zetten.",
+      "publishedAt": "2026-12-03T09:39:50.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Même Serge Gumienny se paie Jonathan Lardot : \"Il perd toute crédibilité\"",
+      "link": "https://www.walfoot.be/news/2026-12-03/meme-serge-gumienny-se-paie-jonathan-lardot-il-perd-toute-credibilite",
+      "summary": "À quoi sert &quot;Under Review&quot;, l’émission de DAZN dans laquelle Jonathan Lardot revient sur les décisions arbitrales du week-end ? À apporter de la transparence, en principe. Mais pour l’ancien arbitre Serge Gumienny, les explications du patron des arbitres entament la crédibilité de l’arbitrage belge et peuvent accentuer la frustration des supporters.",
+      "publishedAt": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Standard komt met groot nieuws over Clasico",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-03/standard-komt-met-groot-nieuws-over-clasico",
+      "summary": "Standard heeft donderdag aangekondigd dat alle tickets voor de Clasico tegen RSC Anderlecht op 20 december de deur uit zijn. Sclessin is uitverkocht, al hangt de uiteindelijke opkomst nog af van hoeveel abonnees daadwerkelijk aanwezig zullen zijn.",
+      "publishedAt": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Papers: Arsenal enter Paz race with Man Utd also keen on teen star Page",
+      "link": "https://www.skysports.com/football/news/12040/13619466/manchester-united-transfer-news-arsenal-ready-to-rival-man-utd-for-como-star-nico-paz-with-united-also-keen-on-teenager-louis-page-paper-talk",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "publishedAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Arteta boos op spelers na onnodig gelijkspel slecht scorend Arsenal",
+      "link": "https://www.vi.nl/nieuws/arteta-boos-op-spelers-na-onnodig-gelijkspel-slecht-scorend-arsenal",
+      "summary": "Mikel Arteta was woensdagavond niet te genieten. De manager van Arsenal zag zijn spelers de afspraken niet nakomen tegen Brentford, resulterende in een derde opeenvolgend gelijkspel in de Premier League.",
+      "publishedAt": "2026-12-03T09:13:14.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Toby Alderweireld laat niets heel van Manchester United: \"Gewoon zwijgen\"",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-03/toby-alderweireld-laat-niets-heel-van-manchester-united-gewoon-zwijgen",
+      "summary": "Manchester United blijft wegzakken en Mauricio Pochettino beleeft een van de slechtste trainersstarts uit de clubgeschiedenis. Toby Alderweireld neemt zijn voormalige coach bij Tottenham wel in bescherming. Volgens de ex-Rode Duivel beschikt de Argentijn op Old Trafford niet over de juiste profielen om zijn kenmerkende hoge pressing te spelen.",
+      "publishedAt": "2026-12-03T09:10:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Geen spetterende headline bij Een Vandaag",
+      "link": "https://www.vi.nl/pro/geen-spetterende-headline-bij-een-vandaag",
+      "summary": "De Treffers was in het afgelopen seizoen de meest succesvolle amateurclub van het bekertoernooi, maar kon woensdag geen vuist maken tegen SC Heerenveen. Dat betekent dat De Blauwe Dennenappel naar een andere club gaat. En dat spits Tim Waterink zijn werkgever niet aan een bijzonder item heeft kunnen helpen.",
+      "publishedAt": "2026-12-03T09:09:30.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "INT",
+      "flag": "🌍",
+      "title": "Dix ans après avoir éliminé les Diables Rouges à l’Euro, l’ex-T1 d’OHL Chris Coleman retrouve une sélection",
+      "link": "https://www.walfoot.be/news/2026-12-03/lex-t1-dohl-chris-coleman-retrouve-une-selection",
+      "summary": "Dix ans après avoir éliminé les Diables Rouges en quarts de finale de l’Euro 2016 avec le Pays de Galles, Chris Coleman retrouve un banc de sélection. L’ancien entraîneur de Louvain, âgé de 56 ans, prend les rênes de la Lituanie.",
+      "publishedAt": "2026-12-03T09:00:00.000Z"
+    },
+    {
+      "type": "rss",
       "source": "Voetbal International",
       "sourceSlug": "voetbal-international",
       "country": "NL",
       "flag": "🇳🇱",
-      "title": "Barkas blikt terug op tijd met Correia: 'De cijfers zeggen genoegen, lijkt me'",
-      "link": "https://www.vi.nl/nieuws/barkas-blikt-terug-op-tijd-met-correia-de-cijfers-zeggen-genoegen-lijkt-me",
-      "summary": "FC Utrecht en keeper Vasilios Barkas pakten zondag in de eerste wedstrijd sinds het ontslag van Anthony Correia drie punten tegen ADO Den Haag . Barkas ontkent dat Correia 'het probleem' was bij FC Utrecht, maar geeft wel aan dat het niet werkte tussen de vertrokken trainer en de spelersgroep.",
-      "publishedAt": "2026-12-02T07:34:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Stijn Vreven zorgt voor verrassing van formaat en trekt naar KRC Genk",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-02/stijn-vreven-zorgt-voor-verrassing-van-formaat-en-trekt-naar-krc-genk",
-      "summary": "Stijn Vreven is op weg naar een nieuwe werkgever in de Challenger Pro League. De 53-jarige oefenmeester laat Sporting Lokeren achter zich en moet bij Jong Genk de sportieve situatie zien recht te trekken. Een opvallende overstap binnen dezelfde reeks.",
-      "publishedAt": "2026-12-02T07:28:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Un pont d'or pour Rudi Garcia ? Son agent dément",
-      "link": "https://www.walfoot.be/news/2026-12-02/un-pont-dor-pour-rudi-garcia-son-agent-dement",
-      "summary": "Libre de tout contrat depuis qu'il n'est plus le sélectionneur de la Belgique, Rudi Garcia va-t-il devenir le nouvel entraîneur d'Al-Ahly, en Egypte ? C'est en tout cas ce qu'indiquent les médias locaux. Mais son agent, Pascal Boisseau, ne semble pas avoir le même avis.",
-      "publishedAt": "2026-12-02T07:20:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Rudi Garcia duikt plots op in verrassend transferverhaal: makelaar grijpt in",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-02/rudi-garcia-duikt-plots-op-in-verrassend-transferverhaal-makelaar-grijpt-in",
-      "summary": "Sinds zijn vertrek als bondscoach van België zit Rudi Garcia zonder club. Lokale media linken hem aan het Egyptische Al-Ahly, maar volgens zijn makelaar Pascal Boisseau klopt daar niets van.",
-      "publishedAt": "2026-12-02T07:15:00.000Z"
+      "title": "Buijs verwacht inkomende wintertransfers bij Fortuna",
+      "link": "https://www.vi.nl/nieuws/villarreal-en-bundesliga-clubs-hebben-fc-twente-revelatie-weidmann-in-vizier",
+      "summary": "De transfermarkt is gesloten, maar nieuws is er altijd. In dit blog blijf je op de hoogte van alle transfers en transfergeruchten bij en rond clubs in de Eredivisie en de Keuken Kampioen Divisie. Bekijk hier ons blog voor de transferperikelen in het buitenland .",
+      "publishedAt": "2026-12-03T08:58:48.000Z"
     },
     {
       "type": "rss",
       "source": "Voetbal International",
       "sourceSlug": "voetbal-international",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Barcola lijkt los bij Liverpool, Wirtz treedt in voetsporen van Gerrard",
+      "link": "https://www.vi.nl/nieuws/barcola-lijkt-los-bij-liverpool-wirtz-in-voetsporen-van-gerrard",
+      "summary": "Bradley Barcola maakte woensdagavond tegen Sunderland dan eindelijk zijn eerste Premier League-doelpunt voor Liverpool. Manager Andoni Iraola hoopt dat het doelpunt een bevrijdende werking heeft op de Franse miljoenenaankoop. Florian Wirtz trad met een goal in de voetsporen van Steven Gerrard.",
+      "publishedAt": "2026-12-03T08:49:32.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Anderlecht zit met dik probleem: 66 speelminuten en wintertransfer niet eens mogelijk",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-03/anderlecht-zit-met-dik-probleem-66-speelminuten-en-wintertransfer-niet-eens-mogelijk",
+      "summary": "Hoe zou het nog zijn met Roméo Amane? De aanwinst van RSC Anderlecht zit tot op heden nog maar aan 66 speelminuten. En het einde van de problemen is nog niet in zicht, want de speler kan deze winter zelfs niet verkocht of uitgeleend worden.",
+      "publishedAt": "2026-12-03T08:45:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Sclessin jouera son rôle à fond : Standard - Anderlecht à guichets fermés",
+      "link": "https://www.walfoot.be/news/2026-12-03/sclessin-jouera-son-role-a-fond-standard-anderlecht-a-guichets-fermes",
+      "summary": "Le Standard a annoncé ce jeudi que tous les billets mis en vente pour le Clasico du 20 décembre face au Sporting d’Anderlecht avaient trouvé preneur. Sclessin sera à guichets fermés, et l’affluence finale dépendra du nombre d’abonnés qui répondront présents.",
+      "publishedAt": "2026-12-03T08:40:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
       "country": "NL",
       "flag": "🇳🇱",
-      "title": "De Kuip of Avondje NAC: Purmersteijn euforisch na dubbele ontlading bij AFC",
-      "link": "https://www.vi.nl/nieuws/de-kuip-of-avondje-nac-purmersteijn-euforisch-na-dubbele-ontlading-bij-afc",
-      "summary": "Bij derdedivisionist Purmersteijn werd de bekerzege op AFC dinsdagavond twee keer gevierd: even dacht iedereen dat keeper Dirk Bakker een beslissende penalty had gekeerd, maar de doelman werd teruggefloten door de arbitrage. Uiteindelijk kwam het toch goed voor Bakker en zijn team. De keeper en trainer Berry Smit hebben al een voorkeur voor een volgende tegenstander.",
-      "publishedAt": "2026-12-02T07:05:59.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Thorgan Hazard parmi les joueurs les mieux payés du RC Lens",
-      "link": "https://www.walfoot.be/news/2026-12-02/thorgan-hazard-parmi-les-joueurs-les-mieux-payes-du-rc-lens",
-      "summary": "De retour au RC Lens depuis l'été dernier, Thorgan Hazard peine pour l'instant à s'imposer au sein de son club formateur. Le salaire de l'ancien joueur d'Anderlecht a récemment été dévoilé par la presse française.",
-      "publishedAt": "2026-12-02T07:00:00.000Z"
+      "title": "Le Carolo Descotte fait tomber Twente, Vandeputte qualifié contre Côme et Jarne Steuckers y a cru",
+      "link": "https://www.walfoot.be/news/2026-12-03/le-carolo-descotte-fait-tomber-twente-vandeputte-qualifie-contre-come-et-jarne-steuckers-y-a-cru",
+      "summary": "Buteur face à Twente (1-0), le Carolo Anthony Descotte a offert au Fortuna Sittard sa place en huitièmes de finale de la Coupe des Pays-Bas. En Italie, la Cremonese a surpris Côme (0-2) avec notre compatriote Jari Vandeputte sur le banc, tandis qu’en Allemagne, Bochum et Jarne Steuckers ont pris la porte face à Augsbourg (1-2) malgré un espoir rapidement devenu vain dans les dernières minutes.",
+      "publishedAt": "2026-12-03T08:20:00.000Z"
     },
     {
       "type": "rss",
@@ -73,54 +183,21 @@
       "sourceSlug": "voetbalkrant",
       "country": "BE",
       "flag": "🇧🇪",
-      "title": "'Opvallende transferwending op komst voor Dodi Lukébakio in januari'",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-02/opvallende-transferwending-op-komst-voor-dodi-lukebakio-in-januari",
-      "summary": "Het huwelijk tussen Dodi Lukébakio en Benfica is voorlopig geen onverdeeld succes. De Rode Duivel slaagt er maar niet in om een vaste basisplaats af te dwingen bij de Portugese topclub. In januari zou hij echter een uitweg geboden kunnen worden door een oude liefde.",
-      "publishedAt": "2026-12-02T07:00:00.000Z"
+      "title": "Beroep Club Brugge voor match tegen Anderlecht heeft verregaande gevolgen",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-03/beroep-club-brugge-voor-match-tegen-anderlecht-heeft-verregaande-gevolgen",
+      "summary": "Het laatste woord is nog niet gezegd over 'Belgogate'. Club Brugge ging in beroep tegen de uitspraak en hoopt nog steeds op twee punten extra. De zaak zal nu bij het BAS worden herbekeken. En dat heeft toch wel wat verregaande gevolgen.",
+      "publishedAt": "2026-12-03T08:20:00.000Z"
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Een goal met veel betekenis voor Robbin Weijenberg",
-      "link": "https://www.vi.nl/pro/een-goal-met-veel-betekenis-voor-robbin-weijenberg",
-      "summary": "De vrolijkste speler van Go Ahead Eagles was dinsdagavond zonder twijfel Robbin Weijenberg. De 22-jarige jeugdexponent stond voor de tweede wedstrijd op rij in de basis en bekroonde dat met zijn eerste goal in het betaalde voetbal. Na de 3-0 zege op TOP Oss stond Weijenberg stil bij het moeilijke jaar dat hij achter de rug heeft.",
-      "publishedAt": "2026-12-02T07:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Issame Charaï doorbreekt de stilte met emotionele boodschap na ontslag bij Westerlo",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-02/issame-chara-doorbreekt-de-stilte-met-emotionele-boodschap-na-ontslag-bij-westerlo",
-      "summary": "Issame Charaï heeft na zijn ontslag bij KVC Westerlo voor het eerst uitgebreid teruggeblikt op zijn passage in de Kempen. De oefenmeester nam via Instagram afscheid van de club en benadrukte vooral zijn trots over het parcours dat hij met de jonge spelersgroep heeft afgelegd.",
-      "publishedAt": "2026-12-02T06:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "DE",
-      "flag": "🌍",
-      "title": "Six buts, mais deux nouveaux blessés pour le Bayern de Vincent Kompany",
-      "link": "https://www.walfoot.be/news/2026-12-02/six-buts-mais-deux-nouveaux-blesses-pour-le-bayern-de-vincent-kompany",
-      "summary": "Soirée parfaite ? Pas tant que ça pour le Bayern de Vincent Kompany, qui a certes planté six buts en huitièmes de finale de la Coupe d'Allemagne, mais a encore perdu deux joueurs sur blessure. L'infirmerie des Bavarois sature et le Bayern comptera près de dix absents pour la réception de Paderborn, vendredi en Bundesliga.",
-      "publishedAt": "2026-12-02T06:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "ES",
-      "flag": "🌍",
-      "title": "'Flick gaat alleskunner De Jong missen in de komende weken'",
-      "link": "https://www.vi.nl/video/flick-gaat-alleskunner-de-jong-missen-in-de-komende-weken",
-      "summary": "In de nieuwe aflevering van VI ZSM blikken Bas van den Hoven en Ton Molenaar vooruit op de wedstrijd van Barcelona tegen Atlético Madrid, met speciale aandacht voor de geblesseerde Frenkie de Jong.",
-      "publishedAt": "2026-12-02T06:30:00.000Z"
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Abu Dhabi GP: Aston Martin's Alonso and Stroll to both miss first practice",
+      "link": "https://www.skysports.com/f1/live-blog/12040/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
       "type": "rss",
@@ -128,54 +205,10 @@
       "sourceSlug": "walfoot",
       "country": "BE",
       "flag": "🇧🇪",
-      "title": "Un entraîneur de D1A sous pression : \"La situation est grave, mais...\"",
-      "link": "https://www.walfoot.be/news/2026-12-02/un-entraneur-de-d1a-sous-pression-la-situation-est-grave-mais",
-      "summary": "Malgré les mauvais résultats de l'Antwerp, Marvin Compper est toujours en poste. L'entraîneur allemand conserve la confiance de sa direction et aura encore l'occasion d'inverser la tendance. Une décision que salue Patrick Goots.",
-      "publishedAt": "2026-12-02T06:20:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "DE",
-      "flag": "🌍",
-      "title": "Vincent Kompany is bijzonder kwaad en haalt fors uit naar Gustaf Nilsson (ex-Club Brugge)",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-02/vincent-kompany-is-bijzonder-kwaad-en-haalt-fors-uit-naar-gustaf-nilsson-ex-club-brugge",
-      "summary": "Bayern München plaatste zich dinsdagavond met een overtuigende 6-1-zege tegen Hertha BSC voor de kwartfinales van de Duitse beker. Toch was Vincent Kompany na afloop behoorlijk kwaad. De Belgische oefenmeester was absoluut niet te spreken over een actie van Gustaf Nilsson.",
-      "publishedAt": "2026-12-02T06:20:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "BBC Sport - Football",
-      "sourceSlug": "bbc-sport-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Staying in London for 53 days - how Arsenal schedule compares to rivals",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
-      "publishedAt": "2026-12-02T06:15:58.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "VI Live: Twente op bezoek bij Fortuna, bomvol Engels programma en Spaanse topper",
-      "link": "https://www.vi.nl/nieuws/vi-live-twente-op-bezoek-bij-fortuna-bomvol-engels-programma-en-spaanse-topper",
-      "summary": "In de Eurojackpot KNVB Beker staan er woensdag weer drie wedstrijden op het programma. SC Heerenveen speelt tegen De Treffers en Fortuna Sittard treft FC Twente. Daarnaast is er een bomvol Premier League-programma met onder meer Chelsea, Liverpool, Manchester United, Manchester City en Arsenal. In de DFB Pokal speelt Borussia Dortmund tegen Eintracht Frankfurt en Spanje is in de ban van Barcelona - Atlético Madrid. Volg het allemaal in deze VI Live.",
-      "publishedAt": "2026-12-02T06:15:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "BBC Sport - Football",
-      "sourceSlug": "bbc-sport-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
-      "summary": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
-      "publishedAt": "2026-12-02T06:10:11.000Z"
+      "title": "L'ancien international brésilien Palhinha décédé à 58 ans",
+      "link": "https://www.walfoot.be/news/2026-12-03/lancien-international-bresilien-palhinha-decede-a-58-ans",
+      "summary": "L'ancien international brésilien Palhinha est décédé ce mercredi dans un accident de la route, à l'âge de 58 ans. Il avait remporté trois fois la Copa Libertadores, deux fois avec São Paulo et une fois avec Cruzeiro.",
+      "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
       "type": "rss",
@@ -183,10 +216,10 @@
       "sourceSlug": "sky-sports-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "The Red Bull vs McLaren ‘showdown' worth millions and momentum",
-      "link": "https://www.skysports.com/f1/news/12040/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
-      "summary": "Formula 1's two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Abu Dhabi Grand Prix.",
-      "publishedAt": "2026-12-02T06:00:00.000Z"
+      "title": "Ref Watch: Send us your questions for Dermot ahead of today's show at 11am on SSN",
+      "link": "https://www.skysports.com/football/live-blog/12040/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+      "summary": "",
+      "publishedAt": "2026-12-03T07:35:00.000Z"
     },
     {
       "type": "rss",
@@ -194,21 +227,10 @@
       "sourceSlug": "sky-sports-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Bentley targets world champ McKenna: 'I have the better resumé!'",
-      "link": "https://www.skysports.com/boxing/news/12040/13618835/denzel-bentley-targets-middleweight-world-champion-aaron-mckenna-i-have-the-better-resum233-and-carry-more-power",
-      "summary": "Denzel Bentley is gunning for Aaron McKenna and the IBF middleweight world title.",
-      "publishedAt": "2026-12-02T06:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "\"On était formatés pour gagner des titres\" : Guillaume Gillet explique ce qui a changé à Anderlecht",
-      "link": "https://www.walfoot.be/news/2026-12-02/on-etait-formates-pour-gagner-des-titres-guillaume-gillet-explique-ce-qui-a-change-a-anderlecht",
-      "summary": "Anderlecht ne domine plus le football belge comme c'était le cas il y a une dizaine d'années. Le club figure toujours parmi les meilleures équipes de Belgique, mais ses années de gloire semblent pour l'instant derrière lui. Quelle est la différence entre l'Anderlecht de l'époque de Guillaume Gillet et celui d'aujourd'hui ? L'ancien Diable Rouge a tenté de répondre à la question dans le podcast La 90ème.",
-      "publishedAt": "2026-12-02T06:00:00.000Z"
+      "title": "Can your team win the Super Bowl? Breaking down contenders and pretenders",
+      "link": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+      "summary": "Can your team win the Super Bowl? We explore some of the contenders and pretenders across the NFL on the road to February's season finale at Sofi Stadium in Los Angeles...",
+      "publishedAt": "2026-12-03T06:00:00.000Z"
     },
     {
       "type": "rss",
@@ -216,98 +238,10 @@
       "sourceSlug": "bbc-sport-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
-      "summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
-      "publishedAt": "2026-12-01T23:44:40.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
-      "link": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
-      "summary": "Manager points to several calls that have gone against Arsenal, while Xabi Alonso is wary of relegation scrap Continue reading...",
-      "publishedAt": "2026-12-01T22:30:02.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
-      "link": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
-      "summary": "On the eve of this match, Gary O’Neil described how man-marking Frank Lampard was a thankless task as a midfielder, and on the sidelines the Coventry head coach again got the better of his opposite number, the pair the Premier League’s only English managers. Brandon Thomas-Asante recorded his first goals at the level, scoring in each half to maintain Coventry’s impressive home form and extend Ipswich’s winless run to seven matches. Coventry have now won four of their past five games here and will head to Manchester United on Saturday brimming with belief after an energised performance. For Ipswich, a trip to Leeds looks daunting. Continue reading...",
-      "publishedAt": "2026-12-01T22:05:03.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
-      "link": "https://www.skysports.com/football/news/12040/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
-      "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium.",
-      "publishedAt": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Coventry move six points clear of drop zone with win over Ipswich",
-      "link": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
-      "summary": "Coventry moved six points clear of the Premier League relegation zone as Brandon Thomas-Asante's double gave them a 2-0 win over fellow newly promoted side Ipswich.",
-      "publishedAt": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Dubois and Kabayel could be set for world heavyweight title unification fight",
-      "link": "https://www.skysports.com/boxing/news/12040/13618940/daniel-dubois-vs-agit-kabayel-promoter-frank-warren-looking-to-set-world-heavyweight-title-unification-fight",
-      "summary": "Promoter Frank Warren is targeting a world heavyweight title unification fight between Daniel Dubois and Agit Kabayel next year, Sky Sports understands.",
-      "publishedAt": "2026-12-01T21:57:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
-      "link": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-      "summary": "Scotland 0-2 Sweden (Olsson 42, Vinberg 81) Hosts not guaranteed place even if they win second leg Melissa Andreatta passionately insisted it is “only half-time” as she praised her spirited side’s encouraging performance against Sweden, but even the most optimistic of Scotland fans will realise that their dreams of qualifying for the 2027 Women’s World Cup look increasingly unlikely to come true after this 2-0 home defeat in their playoff first leg. Bidding to qualify for only their second World Cup, Scotland had hoped to grab something to hold on to for Saturday’s second leg, but goals from Beata Olsson and Matilda Vinberg gave a commanding advantage to a Sweden side ranked eighth in the world, despite the Scots making things very difficult for them. Continue reading...",
-      "publishedAt": "2026-12-01T21:51:24.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "BBC Sport - Football",
-      "sourceSlug": "bbc-sport-football",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "Have England made most of lengthy World Cup qualification?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
-      "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
-      "publishedAt": "2026-12-01T21:38:17.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United | Jamie Jackson",
-      "link": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
-      "summary": "Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club’s ills Twenty-four hours before Jason Wilcox departed as director of football, Manchester United’s latest head coach said: “We need to build the right environment.” Mauricio Pochettino is correct. Most observers of the United circus see a club with major fault lines that have to be reconstructed as a best-in-class organisation. Yet to do so means expunging the factions inside United, the Ineos-led power base of Sir Jim Ratcliffe, the minority owner, and the six Glazer siblings, the majority proprietors who have saddled the club with debt of about £1.1bn. Wilcox leaving was met with understandable rejoicing from fans but it will not solve the ills because he is merely the latest fall guy of Ratcliffe’s quasi-farcical reign as United’s sporting controller. Continue reading...",
-      "publishedAt": "2026-12-01T19:55:53.000Z"
+      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+      "publishedAt": "2026-12-03T00:36:57.000Z"
     },
     {
       "type": "rss",
@@ -315,21 +249,87 @@
       "sourceSlug": "bbc-sport-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-      "publishedAt": "2026-12-01T19:34:05.000Z"
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+      "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+      "publishedAt": "2026-12-03T00:16:50.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "BBC Sport - Football",
+      "sourceSlug": "bbc-sport-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+      "publishedAt": "2026-12-02T23:13:46.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "BBC Sport - Football",
+      "sourceSlug": "bbc-sport-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+      "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
+      "publishedAt": "2026-12-02T23:05:43.000Z"
     },
     {
       "type": "rss",
       "source": "The Guardian Football",
       "sourceSlug": "the-guardian-football",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
-      "link": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
-      "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83) Stanway brace all but ensures place at Brazil 2027 England are 90 minutes away from securing their place at the Brazil World Cup, with Sarina Wiegman’s side taking a commanding four-goal lead over Ukraine into the second leg of their World Cup playoff at Wembley on Saturday. There is little to discern from a game between two sides that are at such different stages of their developmental journeys. It is slightly absurd that a team who earned 15 points in the qualifying group stage, higher than two of the four group winners that secured automatic qualification for next summer’s World Cup, found themselves in the second qualifying playoff round against a team that finished bottom of the same group with zero points. Continue reading...",
-      "publishedAt": "2026-12-01T19:09:55.000Z"
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Dango Ouattara’s late Brentford leveller stuns Arsenal and angers Mikel Arteta",
+      "link": "https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report",
+      "summary": "Mikel Arteta knew he would enjoy a “better view” from the padded seats at the Gtech Stadium as he served a touchline ban for three yellow cards, the last of which was picked up during Sunday’s fiery 2-2 home draw with Manchester City. “It will be a different experience,” the Arsenal manager said. All Arteta wanted was a positive one – however difficult it was for him to watch from afar – and, above all, a victory. Arsenal had drawn at Newcastle in the Premier League game before City. It was hardly a wobble but it was nevertheless time for them to make it happen against a Brentford team who have won plenty of admirers and added more here. Continue reading...",
+      "publishedAt": "2026-12-02T22:20:14.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+      "link": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+      "summary": "As, late in the second half, Manchester United forfeited possession in a dangerous area and, yet again, Newcastle attacked, Mauricio Pochettino spun on his heels, faced the away dugout and shook his head. After three Premier League games and three defeats, 10 goals conceded and just one scored, he and his staff are starting to appreciate the sheer scale of the challenge they have accepted at Old Trafford. Continue reading...",
+      "publishedAt": "2026-12-02T22:18:21.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Chelsea’s last-gasp turnaround sinks Palace and blows doors off at the Bridge",
+      "link": "https://www.theguardian.com/football/2026/dec/02/chelsea-crystal-palace-premier-league-match-report",
+      "summary": "Xabi Alonso described it as an “explosion”; the noise, the relief, the sheer delight that engulfed Stamford Bridge after two added-time goals turned defeat into victory for his side. A win against Crystal Palace has not put all Chelsea’s woes behind them – for much of this match they were all too present in fact – but it’s a start and it could prove cathartic. A stunning late strike by Estêvão completed a turnaround that had looked entirely unlikely as this match moved into stoppage time. At that point Chelsea were staring at a seventh defeat in just 13 league fixtures as they trailed to Jean-Philippe Mateta’s poacher’s goal. Continue reading...",
+      "publishedAt": "2026-12-02T22:04:39.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
+      "link": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
+      "summary": "The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair. It was a rescue act and a 95th‑minute winner combined. Misgivings were growing over both the £123m winger’s end product and the Liverpool performance when Alexis Mac Allister’s stoppage-time shot deflected off ­Dayann Méthalie into the path of Barcola. ­Sunderland, having resisted ­sustained ­second‑half pressure, were about to endure a painful final blow. Continue reading...",
+      "publishedAt": "2026-12-02T21:53:30.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Newcastle latest: Jaissle looking forward to 'special' derby day after Man Utd win",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:00:00.000Z"
     }
   ]
 }
