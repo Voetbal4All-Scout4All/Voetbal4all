@@ -1,93 +1,16 @@
 {
-  "generatedAt": "2026-12-16T18:44:42.806Z",
+  "generatedAt": "2026-12-17T00:47:54.689Z",
   "items": [
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "VI Live: Borges zorgt vlak voor rust met knal voor 0-1 van Feyenoord bij GVVV",
-      "link": "https://www.vi.nl/nieuws/vi-live-bekerpotjes-voor-feyenoord-az-en-psv-ook-liverpool-en-atletico-spelen",
-      "summary": "In deze VI Live volg je het voetbal in de Eurojackpot KNVB Beker. Feyenoord gaat op bezoek bij GVVV, AZ bij HSV Hoek en PSV neemt het op tegen Vitesse. Verder is er ook bekervoetbal in Engeland, Spanje en Italië. Paris Saint-Germain speelt om 17.00 uur de finale van de Interncontinental Cup tegen Mamelodi Sundowns FC.",
-      "publishedAt": "2026-12-16T18:35:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
+      "source": "BBC Sport - Football",
+      "sourceSlug": "bbc-sport-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-      "link": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-      "summary": "⚽ Carabao Cup updates from 8pm GMT kick-off ⚽ Live scores | Ekitiké’s return delayed | Email Scott Liverpool aren’t in the best nick at the moment. Goals are coming at something of a premium, and so they’ve only won one of their last six matches, a last-minute salvage job against struggling Sunderland. Andoni Iraola would hand-pick a better time to welcome his old club if he could. But then his Bournemouth successor Marco Rose could say the same. After a heater of 11 consecutive wins in all competitions, his team have cooled off somewhat. A goalless draw with Brighton ended their winning run, and now they’re on a sequence of three losses in a row, the last a brave but ultimately futile 4-1 defeat at Arsenal. Continue reading...",
-      "publishedAt": "2026-12-16T18:30:51.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
-      "link": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-      "summary": "⚽ Updates from 8pm GMT games as league stage concludes ⚽ Top 100 players in the world | Get in touch with Niall Here are all nine games, with each team’s current position in the league phase table … (3rd) Bayern Munich v Barcelona (1st) (13th) HB Køge v Benfica (10th) (14th) Inter v Arsenal (8th) (17th) Leuven v Chelsea (4th) (5th) Manchester City v Austria Wien (18th) (2nd) OL Lyonnes v Häcken (16th) (11th) Paris Saint-Germain v Juventus (7th) (9th) Roma v Real Madrid (6th) (15th) Servette v Paris FC (12th) Continue reading...",
-      "publishedAt": "2026-12-16T18:30:51.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Seedorf spreekt grote ambitie uit met Corinthians",
-      "link": "https://www.vi.nl/nieuws/seedorf-spreekt-grote-ambitie-uit-met-corinthians",
-      "summary": "Clarence Seedorf hield Corinthians in de Série A van Brazilië en in het nieuwe Kerstnummer van VI gaat de Nederlander in op de nieuwe doelen die hij zichzelf en zijn club heeft gesteld. 'Als speler had ik altijd grote ambities en die sprak ik gewoon uit. Als trainer is dat niet anders.'",
-      "publishedAt": "2026-12-16T18:30:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "'FIFA heeft onafhankelijk onderzoek naar veelbesproken WK-plan afgewezen'",
-      "link": "https://www.vi.nl/nieuws/fifa-heeft-onafhankelijk-onderzoek-naar-veelbesproken-wk-plan-afgewezen",
-      "summary": "De FIFA had geen trek in een onafhankelijk onderzoek naar het veelbesproken plan om de WK-rechten te verkopen. Dat meldt het internationale persbureau Reuters , dat officiële documenten heeft ingezien.",
-      "publishedAt": "2026-12-16T18:28:59.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Mateta on Palace bench as Frank makes nine changes vs Sunderland LIVE!",
-      "link": "https://www.skysports.com/football/crystal-palace-vs-sunderland/live/579048",
-      "summary": "",
-      "publishedAt": "2026-12-16T18:13:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "FIFA bevestigt 48 deelnemers aan WK 2030: dit is de verdeling",
-      "link": "https://www.vi.nl/nieuws/fifa-bevestigt-48-deelnemers-aan-wk-2030-dit-is-de-verdeling",
-      "summary": "De FIFA heeft woensdag bevestigd dat ook het WK 2030 uit 48 landen zal bestaan. Dat was vorig WK – dat van 2026 in de Verenigde Staten, Canada en Mexico – voor het eerst het geval . Het WK in Qatar bestond nog uit 32 deelnemers.",
-      "publishedAt": "2026-12-16T18:07:19.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Nog negen: Ronaldo kan magische doelpuntenmijlpaal na dubbelslag ruiken",
-      "link": "https://www.vi.nl/nieuws/nog-negen-ronaldo-kan-magische-doelpuntenmijlpaal-na-dubbelslag-ruiken",
-      "summary": "Cristiano Ronaldo komt steeds dichter bij de magische mijlpaal van duizend doelpunten. De Portugese routinier was woensdagavond voor de 990ste en 991ste keer in zijn carrière trefzeker. Zo droeg hij bij aan een 2-4 zege van Al-Nassr op Al-Fayha.",
-      "publishedAt": "2026-12-16T18:00:00.000Z"
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+      "publishedAt": "2026-12-17T00:20:59.000Z"
     },
     {
       "type": "rss",
@@ -95,10 +18,153 @@
       "sourceSlug": "bbc-sport-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Watford owner Pozzo in talks to sell Championship club",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-      "publishedAt": "2026-12-16T17:59:05.000Z"
+      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+      "publishedAt": "2026-12-16T23:56:54.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "DE",
+      "flag": "🌍",
+      "title": "Papers: Man Utd make Dortmund defender prime January target",
+      "link": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "publishedAt": "2026-12-16T23:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Raman vrijgelaten 'onder strikte voorwaarden', KV Mechelen in onzekerheid",
+      "link": "https://www.vi.nl/nieuws/raman-vrijgelaten-onder-strikte-voorwaarden-kv-mechelen-in-onzekerheid",
+      "summary": "De situatie rondom Benito Raman maakt een hoop los in België. De 32-jarige Belgische spits wordt verdacht van valsheid in geschriften, witwasmisdrijven, private omkoping en schending van de kansspelwetgeving. Raman is 'onder strikte voorwaarden' voorlopig vrijgelaten. Zijn meest recente werkgever KV Mechelen zit in grote onzekerheid.",
+      "publishedAt": "2026-12-16T22:49:32.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Rehm wil niets weten van vertrek: 'Ik vecht voor de club en ik hou van de club'",
+      "link": "https://www.vi.nl/nieuws/rehm-wil-niets-weten-van-vertrek-ik-vecht-voor-de-club-en-ik-hou-van-de-club",
+      "summary": "Rüdiger Rehm zou op het punt staan om vervangen te worden bij Vitesse, maar de Duitser deed woensdag zelf alsof zijn neus bloedde. Met zijn Arnhemse equipe werd de trainer uitgeschakeld in de Eurojackpot KNVB Beker door PSV. Na afloop ging het echter vooral over zijn positie.",
+      "publishedAt": "2026-12-16T22:49:14.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "McTominay op de vuist met tegenstander tijdens pijnlijke bekeravond Napoli",
+      "link": "https://www.vi.nl/nieuws/vi-live-bekerpotjes-voor-feyenoord-az-en-psv-ook-liverpool-en-atletico-spelen",
+      "summary": "In deze VI Live volgden we het voetbal in de Eurojackpot KNVB Beker. Feyenoord ging op bezoek bij GVVV, AZ bij HSV Hoek en PSV nam het op tegen Vitesse. Verder was er ook bekervoetbal in Engeland, Spanje en Italië. Paris Saint-Germain speelde om 17.00 uur de finale van de Interncontinental Cup tegen Mamelodi Sundowns FC. Lees hieronder alles rustig terug.",
+      "publishedAt": "2026-12-16T22:47:49.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "IT",
+      "flag": "🌍",
+      "title": "Omhaal levert Bologna-aanvaller Orsolini nachtjes in ziekenhuis op",
+      "link": "https://www.vi.nl/nieuws/omhaal-levert-bologna-aanvaller-orsolini-nachtjes-in-ziekenhuis-op",
+      "summary": "Bologna plaatste zich dinsdagavond voor de volgende ronde van de Coppa Italia, maar na afloop waren er ook zorgen. Riccardo Orsolini kwam verkeerd terecht na een omhaal en moet ter observatie enkele dagen in het ziekenhuis blijven.",
+      "publishedAt": "2026-12-16T22:41:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Bosz looft oude club Vitesse: 'We hebben goede weerstand gehad'",
+      "link": "https://www.vi.nl/nieuws/bosz-looft-oude-club-vitesse-we-hebben-goede-weerstand-gehad",
+      "summary": "PSV moest even op gang komen, maar beleefde uiteindelijk een vrij eenvoudige avond tegen de nummer zestien van de Keuken Kampioen Divisie: Vitesse. Trainer Peter Bosz was na afloop complimenteus over zijn oude club en legde verder uit waarom Filip Kostic in het bekerduel zijn aanvoerder was.",
+      "publishedAt": "2026-12-16T22:37:44.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "link": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "summary": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals. Goals from Khadija Shaw and Carlotta Wamser either side of half-time were enough to put Manchester City in control and Mary Fowler’s late third sealed the win and a sixth-placed finish, just one point off the top four, which means they will contest a playoff in February against one of the two lowest-ranked qualifiers. Continue reading...",
+      "publishedAt": "2026-12-16T22:02:35.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "INT",
+      "flag": "🌍",
+      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
+      "link": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+      "summary": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
+      "publishedAt": "2026-12-16T22:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "link": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "summary": "Frustrations that had built up over several weeks were vented in 22 ­minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time. Andoni Iraola’s former club Bournemouth picked the wrong night for a reunion and were picked apart by an opponent rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant display – in the space of 22 minutes either side of the interval, to be exact – as in their previous five matches combined to deny Bournemouth a place in the last four for the first time. James McConnell opened his Liverpool account with an excellent finish and Trey Nyoni produced an even better one to sandwich two goals by Víctor Muñoz. Continue reading...",
+      "publishedAt": "2026-12-16T21:58:46.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
+      "link": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+      "summary": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
+      "publishedAt": "2026-12-16T21:57:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+      "link": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+      "summary": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the last two seasons. But, as Thomas Frank had pointed out beforehand, it also means the Premier League’s bottom side now face what the Palace manager described as the “horrendous” prospect of adding another two games to their already hectic schedule. His counterpart, Régis Le Bris, will not mind that Sunderland failed to reach the semi-finals for the first time since losing to Manchester City in the 2014 final if his side can overcome Palace in Sunday’s relegation six-pointer at the Stadium of Light. Continue reading...",
+      "publishedAt": "2026-12-16T21:41:46.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?",
+      "link": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "summary": "",
+      "publishedAt": "2026-12-16T21:40:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
+      "link": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+      "summary": "Crystal Palace secured back-to-back victories for the first time since September as Quinten Timber's stunning strike sealed a 1-0 win over Sunderland and a place in the Carabao Cup semi-finals.",
+      "publishedAt": "2026-12-16T21:36:00.000Z"
     },
     {
       "type": "rss",
@@ -117,65 +183,10 @@
       "sourceSlug": "the-guardian-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Some football clubs have looked to profit from associated charities, report claims",
-      "link": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
-      "summary": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. The vital role that football club charities (FCCs) play in England and Wales is outlined in a report by a team of sports lecturers at Liverpool John Moores University published on Wednesday. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes. Continue reading...",
-      "publishedAt": "2026-12-16T17:56:32.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Ferrari announce 2027 car launch date and name",
-      "link": "https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "summary": "",
-      "publishedAt": "2026-12-16T17:41:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
       "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
       "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
       "summary": "Cushing poised to take charge after winter break He won WSL with Manchester City in 2016 Arsenal Women have agreed a deal with ­Denver Summit that will allow Nick Cushing to become their head coach. The Englishman has a contract until 2028 with the NWSL side but it is understood that Arsenal have agreed to pay the release clause, which sources have described as a “very substantial fee” for the ­women’s game, and the 42-year-old coach is poised to take over after the winter break in the Women’s Super League. Continue reading...",
       "publishedAt": "2026-12-16T17:17:47.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
-      "link": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
-      "summary": "Old Trafford head coach becomes a racehorse part-owner Ferguson fallout over horse began club’s precipitous slide Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility that they will prop up the Premier League at Christmas, there may be mixed feelings about the news that Mauricio Pochettino, United’s head coach, has taken his first steps into horse racing. The Argentinian has agreed to head a racing and breeding syndicate but it is the toxic fallout from Sir Alex Ferguson’s co-ownership of Rock Of Gibraltar, a multiple Group One and Classic winner in 2002, that still haunts the memories of many of the team’s fans. Continue reading...",
-      "publishedAt": "2026-12-16T17:11:03.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "World Darts Championship LIVE! Munyua, Van Barneveld, Humphries in action",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace",
-      "summary": "",
-      "publishedAt": "2026-12-16T17:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Rock stunned by Gawlas in shock Ally Pally exit",
-      "link": "https://www.skysports.com/darts/news/12040/13624526/world-darts-championship-josh-rock-suffers-shock-early-exit-to-adam-gawlas-at-alexandra-palace-after-kevin-doets-wins",
-      "summary": "Josh Rock's torrid second half of the year continued after a shock 3-1 defeat to Adam Gawlas and first-round exit at the World Darts Championship.",
-      "publishedAt": "2026-12-16T16:30:00.000Z"
     },
     {
       "type": "rss",
@@ -190,6 +201,17 @@
     },
     {
       "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
+      "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+      "summary": "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found. Mikel Arteta’s side had 102 injuries from 1 July 2025 to 30 June 2026 – far ahead of the next-placed team, Chelsea, who had 71 injuries coming off a summer where they won the Club World Cup. Continue reading...",
+      "publishedAt": "2026-12-16T15:00:42.000Z"
+    },
+    {
+      "type": "rss",
       "source": "BBC Sport - Football",
       "sourceSlug": "bbc-sport-football",
       "country": "UK",
@@ -201,58 +223,14 @@
     },
     {
       "type": "rss",
-      "source": "BBC Sport - Football",
-      "sourceSlug": "bbc-sport-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-      "publishedAt": "2026-12-16T11:31:58.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Liverpool vs Bournemouth team news LIVE!",
-      "link": "https://www.skysports.com/football/liverpool-vs-bournemouth/live/579050",
-      "summary": "",
-      "publishedAt": "2026-12-16T09:31:00.000Z"
-    },
-    {
-      "type": "rss",
       "source": "Voetbalkrant",
       "sourceSlug": "voetbalkrant",
       "country": "BE",
       "flag": "🇧🇪",
-      "title": "Ontdekking Tsawa spreekt de woorden van Club Brugge-coach Ivan Leko enigszins tegen",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/ontdekking-tsawa-spreekt-de-woorden-van-club-brugge-coach-ivan-leko-enigszins-tegen",
-      "summary": "Ivan Leko was er wel erg snel bij om bij Club Brugge het woord 'crisis' in de mond te nemen. Tsawa (22) ziet het zelf enigszins anders. Volgens de jonge Zwitser heerst in de kleedkamer totaal niet het gevoel dat Club er zo erg aan toe is.",
-      "publishedAt": "2026-12-16T06:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Trop, c'est trop ! La fédération belge engage des démarches juridiques contre la FIFA dans l'affaire Balogun",
-      "link": "https://www.walfoot.be/news/2026-12-16/trop-cest-trop-la-federation-belge-engage-des-demarches-juridiques-contre-la-fifa-dans-laffaire-balogun",
-      "summary": "La patience de la fédération belge de football semble être arrivée à son terme. L'affaire Balogun traîne toujours, cinq mois après la fin de la Coupe du monde. Aucune clarté n'a encore été apportée concernant l'annulation de la suspension de Balogun pour le huitième de finale entre les États-Unis et la Belgique. La fédération va donc poursuivre ses démarches.",
-      "publishedAt": "2026-12-16T06:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "FR",
-      "flag": "🌍",
-      "title": "🎥 Mika Godts à l'assist pour le premier trophée de sa carrière avec le PSG !",
-      "link": "https://www.walfoot.be/news/2026-12-16/-mika-godts-a-lassist-pour-le-premier-trophee-de-sa-carriere-avec-le-psg-",
-      "summary": "Le PSG a remporté la Coupe intercontinentale de la FIFA en s'imposant contre les Mamelodi Sundowns. Mika Godts est entré au jeu et s'est montré décisif.",
-      "publishedAt": "2026-12-16T06:30:00.000Z"
+      "title": "Voormalig Standard-doelman Bodart kon inmiddels al terug in de JPL keepen: \"Met die club was het serieus\"",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/voormalig-standard-doelman-bodart-kon-inmiddels-al-terug-in-de-jpl-keepen-met-die-club-was-het-serieus",
+      "summary": "Arnaud Bodart verkeert in uitstekende vorm bij Le Havre, maar had evengoed weer tussen de palen kunnen staan in de Belgische competitie. De Luikenaar blikt terug op een bewogen transferzomer.",
+      "publishedAt": "2026-12-16T10:30:00.000Z"
     },
     {
       "type": "rss",
@@ -260,21 +238,32 @@
       "sourceSlug": "walfoot",
       "country": "BE",
       "flag": "🇧🇪",
-      "title": "Mons accorde un contrat pro à un gardien de D2 FFA : \"Nous sommes un peu les dindons de la farce\"",
-      "link": "https://www.walfoot.be/news/2026-12-16/mons-accorde-un-contrat-pro-a-un-gardien-de-d2-ffa-nous-sommes-un-peu-les-dindons-de-la-farce",
-      "summary": "Tanguy Moriconi est le nouveau gardien de Mons. Il arrive en provenance du Stade Brainois, qui se retrouve bien démuni.",
-      "publishedAt": "2026-12-16T06:20:00.000Z"
+      "title": "Un million sinon rien ? Charleroi sur la piste d'une nouvelle pépite africaine",
+      "link": "https://www.walfoot.be/news/2026-12-16/un-million-sinon-rien-charleroi-sur-la-piste-dune-nouvelle-pepite-africaine",
+      "summary": "Ces dernières années, Charleroi a eu le nez fin dans sa détection de jeunes talents issus du continent africain. Un nouvel exemple pourrait bientôt débarquer au Mambourg.",
+      "publishedAt": "2026-12-16T10:00:00.000Z"
     },
     {
       "type": "rss",
       "source": "Voetbalkrant",
       "sourceSlug": "voetbalkrant",
-      "country": "INT",
+      "country": "IT",
       "flag": "🌍",
-      "title": "Belgische voetbalbond heeft genoeg van FIFA-getreuzel en neemt juridische stappen in zaak-Balogun",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/belgische-voetbalbond-heeft-genoeg-van-fifa-getreuzel-en-neemt-juridische-stappen-in-zaak-balogun",
-      "summary": "Het geduld van de Belgische voetbalbond heeft zo stilaan een eindpunt bereikt. De zaak-Balogun sleept nog altijd aan, inmiddels vijf maanden na afloop van het WK. Er is nog altijd geen duidelijkheid over de intrekking van de schorsing van Balogun voor de achtste finale tussen Amerika en België. Daarom onderneemt de voetbalbond verdere stappen.",
-      "publishedAt": "2026-12-16T06:20:00.000Z"
+      "title": "'Noa Lang net als Kevin De Bruyne straks weg bij Napoli? Mooie comeback komt plots in aanmerking'",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/noa-lang-net-als-kevin-de-bruyne-straks-weg-bij-napoli-mooie-comeback-komt-plots-in-aanmerking",
+      "summary": "Noa Lang heeft al laten blijken dat hij de visie van Kevin De Bruyne op de spelwijze van Napoli deelt. Vertrekken ze straks allebei bij de Italiaanse club?",
+      "publishedAt": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "\"Je lui ai envoyé notre idée il y a quelques mois\" : Thibaut Courtois investit aux côtés d'un attaquant de D1A",
+      "link": "https://www.walfoot.be/news/2026-12-16/je-lui-ai-envoye-notre-idee-il-y-a-quelques-mois-thibaut-courtois-investit-aux-cotes-dun-attaquant-de-d1a",
+      "summary": "Thibaut Courtois a ses propres façons de se détendre. En plus d'être footballeur professionnel, il est également investisseur. Il prend évidemment cela au sérieux, mais cela peut aussi donner lieu à des moments amusants.",
+      "publishedAt": "2026-12-16T09:40:00.000Z"
     },
     {
       "type": "rss",
@@ -282,43 +271,10 @@
       "sourceSlug": "voetbalkrant",
       "country": "BE",
       "flag": "🇧🇪",
-      "title": "OFFICIEEL: Dit is de Speler van de Maand in de JPL",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/officieel-dit-is-de-speler-van-de-maand-in-de-jpl",
-      "summary": "Adnane Abid heeft de prijs voor Speler van de Maand november in de Jupiler Pro League in de wacht gesleept. De flankaanvaller van Standard haalde het van ploegmaat Dennis Ayensa en Cercle Brugge-spits Steve Ngoura, nadat hij in drie wedstrijden rechtstreeks betrokken was bij vier doelpunten.",
-      "publishedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "ES",
-      "flag": "🌍",
-      "title": "Lucas Noubi de retour aux affaires... contre le Real Madrid ?",
-      "link": "https://www.walfoot.be/news/2026-12-16/lucas-noubi-de-retour-aux-affaires-contre-le-real-madrid-",
-      "summary": "Titulaire lors des cinq premières journées de championnat, Lucas Noubi n'a ensuite disputé qu'une seule rencontre de Liga entre la mi-septembre et la mi-décembre. Relégué sur le banc depuis plusieurs semaines, l'ancien défenseur central du Standard devrait néanmoins profiter de la suspension de l'un de ses coéquipiers pour retrouver une place dans le onze de départ à l'occasion de la réception du Real Madrid, dimanche.",
-      "publishedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Kevin De Bruyne a tranché : \"L'un des principaux acteurs du mercato\"",
-      "link": "https://www.walfoot.be/news/2026-12-16/kevin-de-bruyne-a-tranche-lun-des-principaux-acteurs-du-mercato",
-      "summary": "Kevin De Bruyne semble vivre ses dernières semaines sous les couleurs de Naples. Le Diable Rouge aurait lui-même décidé de quitter le club italien dès le mois de janvier. En parallèle, les discussions avec le PSV Eindhoven prendraient une tournure de plus en plus concrète.",
-      "publishedAt": "2026-12-16T05:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "ES",
-      "flag": "🌍",
-      "title": "Voormalig toptalent van Standard krijgt mogelijk uitgerekend tegen Real Madrid zijn grote kans",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/voormalig-toptalent-van-standard-krijgt-mogelijk-uitgerekend-tegen-real-madrid-zijn-grote-kans",
-      "summary": "Lucas Noubi stond tijdens de eerste vijf competitiewedstrijden telkens aan de aftrap, maar kwam tussen midden september en midden december nog slechts één keer in actie in La Liga. De voormalige verdediger van Standard verdween de voorbije weken naar de bank, al kan de schorsing van een ploegmaat hem zondag opnieuw een basisplaats opleveren tegen Real Madrid.",
-      "publishedAt": "2026-12-16T05:40:00.000Z"
+      "title": "'Concurrentie voor Chelsea-talent is enorm en nu heeft Club Brugge ook nog bijkomend probleem'",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/concurrentie-voor-chelsea-talent-is-enorm-en-nu-heeft-club-brugge-ook-nog-bijkomend-probleem",
+      "summary": "Er staat een Chelsea-talent op de radar van Club Brugge, maar komt het ook tot een transfer? Het zou wel heel sterk zijn van blauw-zwart als het dit kan klaarspelen. Ten eerste is de concurrentie enorm en bovendien wil Chelsea de speler ook niet laten gaan.",
+      "publishedAt": "2026-12-16T09:40:00.000Z"
     },
     {
       "type": "rss",
@@ -326,10 +282,54 @@
       "sourceSlug": "voetbalkrant",
       "country": "BE",
       "flag": "🇧🇪",
-      "title": "Jonas De Roeck komt terug op incident tegen KAA Gent",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/jonas-de-roeck-komt-terug-op-incident-tegen-kaa-gent",
-      "summary": "Jonas De Roeck heeft gereageerd op de schorsing die hem boven het hoofd hangt na zijn rode kaart tegen KAA Gent. De trainer van STVV beseft dat hij in de fout is gegaan.",
-      "publishedAt": "2026-12-16T05:20:00.000Z"
+      "title": "Jelle Vossen deelt in de feestvreugde: koploper Beerschot stoomt door in de Challenger Pro League",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/jelle-vossen-deelt-in-de-feestvreugde-koploper-beerschot-stoomt-door-in-de-challenger-pro-league",
+      "summary": "Beerschot heeft Club NXT zonder veel pardon opzijgezet. De Antwerpenaren wonnen met 4-0, boekten hun twaalfde competitiezege op rij en lopen bovenaan in de Challenger Pro League verder weg van de concurrentie.",
+      "publishedAt": "2026-12-16T09:32:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Mons et Tubize-Braine rejoints : Rochefort co-leader de D1 FFA !",
+      "link": "https://www.walfoot.be/news/2026-12-16/mons-et-tubize-braine-rejoints-rochefort-co-leader-de-d1-ffa-",
+      "summary": "Ce mercredi soir, la D1 FFA avait un match d'aligenement au menu. Rochefort s'est imposé à l'Olympic Charleroi et revient à hauteur de Mons et Tubize-Braine en tête du classement.",
+      "publishedAt": "2026-12-16T09:25:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Eén Standard-speler is dan toch in de zevende hemel: \"Dit zal ik nooit vergeten\"",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-16/een-standard-speler-is-dan-toch-in-de-zevende-hemel-dit-zal-ik-nooit-vergeten",
+      "summary": "Laurens Goemaere kreeg vorig weekend op het veld van Zulte Waregem eindelijk zijn eerste minuten voor Standard. De 20-jarige middenvelder kon de nederlaag niet afwenden, maar beleefde wel een persoonlijke mijlpaal. Met de Clasico tegen Anderlecht in het vooruitzicht hoopt hij op een vervolg.",
+      "publishedAt": "2026-12-16T09:20:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Jelle Vossen participe à la fête : le leader de D1B trace sa route",
+      "link": "https://www.walfoot.be/news/2026-12-16/jelle-vossen-participe-a-la-fete-le-leader-de-d1b-trace-sa-route",
+      "summary": "Le Beerschot a poursuivi sur sa lancée en battant le Club NXT sur un score sans appel (4-0). Les Rats trônent plus que jamais en tête de la D1B.",
+      "publishedAt": "2026-12-16T09:10:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Le fils du président de la RAAL impliqué dans une bagarre à l'Easi Arena ? Il rétablit sa version des faits",
+      "link": "https://www.walfoot.be/news/2026-12-16/le-fils-du-president-de-la-raal-implique-dans-une-bagarre-a-leasi-arena-il-retablit-sa-version-des-faits",
+      "summary": "La RAAL vit un moment de tension après le communiqué marquant la non-reconnaissance de deux groupes de supporters. Aujourd'hui, c'est une vidéo impliquant Stéphane Curaba, le fils du président, qui a fait parler.",
+      "publishedAt": "2026-12-16T08:40:00.000Z"
     }
   ]
 }
