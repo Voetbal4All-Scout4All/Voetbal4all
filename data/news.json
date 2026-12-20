@@ -1,49 +1,192 @@
 {
-  "generatedAt": "2026-12-20T04:12:51.776Z",
+  "generatedAt": "2026-12-20T10:39:25.602Z",
   "items": [
     {
       "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Calvert-Lewin laat Leeds dromen van Europese rentree: 'Hij verdient de spotlight'",
+      "link": "https://www.vi.nl/nieuws/calvert-lewin-laat-leeds-dromen-van-europese-rentree-hij-verdient-de-spotlight",
+      "summary": "Leeds United beleeft een geweldige eerste seizoenshelft onder manager Daniel Farke. De Duitser heeft het op de rit en dat komt vooral door het scorende vermogen van Dominic Calvert-Lewin. Zaterdag scoorde de 29-jarige Engelse spits opnieuw twee keer.",
+      "publishedAt": "2026-12-20T10:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "\"J'ai pleuré avant le match, crié pendant et sauté après\" : journée riche en émotions pour Philippe Clement",
+      "link": "https://www.walfoot.be/news/2026-12-20/journee-riche-en-emotions-pour-philippe-clement",
+      "summary": "Philippe Clement a vécu une journée particulièrement riche en émotions samedi à Norwich City. Avant la rencontre face à Wolverhampton, l'entraîneur belge a reçu un magnifique hommage de la part des supporters. Un moment fort qu'il a ensuite pu savourer davantage avec la victoire de son équipe (3-1), pourtant réduite à neuf contre onze.",
+      "publishedAt": "2026-12-20T10:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
+      "link": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+      "summary": "⚽ All the latest news before Sunday’s major action ⚽ Today’s fixtures | Tables | Top scorers | Mail Sarah Arsenal manager Mikel Arteta will not be underestimating Manchester United when they take each other on in the Premier League later today: My partner’s band played a wedding last night and the Lionesses manager Sarina Wiegman was a guest and it got me wondering about all the weird and wonderful ways people bump in to footballers and celebrities. Do you have any good stories? If so let me know by emailing or writing a note in the comment section. Continue reading...",
+      "publishedAt": "2026-12-20T10:28:23.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Speler van KAA Gent geeft AC Milan opvallend advies over Nicolo Tresoldi",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-20/speler-van-kaa-gent-geeft-ac-milan-opvallend-advies-over-nicolo-tresoldi",
+      "summary": "Nicolò Tresoldi heeft met zijn prestaties bij Club Brugge de belangstelling gewekt van verschillende Europese grootmachten. Ook in Italië willen ze steeds meer te weten komen over de spits van blauw-zwart. Daarvoor klopten ze aan bij Siebe Van der Heyden, die als verdediger van KAA Gent uit ervaring weet hoe moeilijk het is om Tresoldi af te stoppen.",
+      "publishedAt": "2026-12-20T10:20:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "FR",
+      "flag": "🌍",
+      "title": "Bordeaux keert terug: toeschouwersrecord sneuvelt, landskampioen maakt rentree",
+      "link": "https://www.vi.nl/nieuws/bordeaux-keert-terug-toeschouwersrecord-sneuvelt-landskampioen-maakt-rentree",
+      "summary": "Girondins Bordeaux heeft zaterdagavond geschiedenis geschreven. De club werd tijdens de wedstrijd tegen Bayonne ondersteund door 30.310 toeschouwers. Nooit eerder kwamen er zoveel mensen kijken naar een wedstrijd in het Franse amateurvoetbal.",
+      "publishedAt": "2026-12-20T10:17:14.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "FC Twente heeft een dieseldoelsaldo",
+      "link": "https://www.vi.nl/video/fc-twente-heeft-een-dieseldoelsaldo",
+      "summary": "FC Twente heeft dit seizoen een opvallend wedstrijdverloop. De ploeg van John van den Brom komt relatief moeilijk op gang, maar maakt dat in de slotfase ruimschoots goed. In Scorebordjournalistiek duiken Bart Frouws en Sjoerd Keizer in de cijfers achter het opvallende doelsaldo van de Enschedeërs.",
+      "publishedAt": "2026-12-20T10:15:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "VI Live: Man Utd op bezoek bij Arsenal, NEC tegen ADO en Groningen naar Cambuur",
+      "link": "https://www.vi.nl/nieuws/vi-live-man-utd-op-bezoek-bij-arsenal-nec-tegen-ado-en-groningen-naar-cambuur",
+      "summary": "Buiten de traditionele topdrie (die een apart liveblog hebben) staan er zondag met NEC tegen ADO Den Haag en SC Cambuur tegen FC Groningen nog twee Eredivisie-duels klaar. In Engeland gaat het in nood verkerende Manchester United op bezoek bij koploper Arsenal. In Spanje komen Real en Atlético Madrid in actie. Volg het in deze VI Live.",
+      "publishedAt": "2026-12-20T10:09:12.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Union - Club de Bruges : les compositions probables du choc au sommet de la Jupiler Pro League",
+      "link": "https://www.walfoot.be/news/2026-12-20/union-club-de-bruges-les-compositions-probables",
+      "summary": "Le choc entre les deux principaux prétendants au titre viendra clôturer ce Super Sunday à 18h30. Découvrez les compositions probables de l'Union Saint-Gilloise et du Club de Bruges pour cette affiche au sommet de la Jupiler Pro League.",
+      "publishedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Union - Club Brugge: dit zijn de vermoedelijke opstellingen de absolute topper",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-20/union-club-brugge-dit-zijn-de-vermoedelijke-opstellingen-de-absolute-topper",
+      "summary": "Super Sunday wordt om 18.30 uur afgesloten met de topper tussen Union en Club Brugge. De twee voornaamste titelconcurrenten nemen het tegen elkaar op in het Dudenpark. Dit zijn de verwachte basiselftallen.",
+      "publishedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Den Uil toont ambitie: 'Dit is een kans voor Excelsior'",
+      "link": "https://www.vi.nl/pro/den-uil-toont-ambitie-dit-is-een-kans-voor-excelsior",
+      "summary": "Met twintig punten op zak gaat Excelsior aan het kerstdiner. Ondanks de 1-3 nederlaag tegen AZ overheerst bij trainer Ruben den Uil tevredenheid over de eerste seizoenshelft. ‘Twintig is één punt meer dan de negentien die we vorig jaar om dezelfde tijd hadden’, rekende Den Uil voor. ‘We hebben maximaal gepresteerd na vijftien wisselingen in de spelersgroep. Dan kan ik dus alleen maar tevreden zijn.’ Dat betekent overigens niet dat Excelsior zich veilig waant. Den Uil: ‘Zeker niet, vorig seizoen hadden we ook een goede reeks op het einde nodig om erin te blijven. Iedere club, op PSV na misschien, heeft zijn ups en downs. Dat zal ook nu zo zijn.’",
+      "publishedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Axel Witsel gespot in Luik: pakt Standard straks uit met mooie verrassing voor Clasico?",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-20/axel-witsel-gespot-in-luik-pakt-standard-straks-uit-met-mooie-verrassing-voor-clasico",
+      "summary": "Axel Witsel vertoeft dit weekend in de Luikse regio. De voormalige Rode Duivel werd zaterdag onder meer gespot op de kerstmarkt in Beyne-Heusay, de gemeente waar zijn vader Thierry gemeenteraadslid is. Zijn aanwezigheid leidt vlak voor de Clasico tussen Standard en RSC Anderlecht uiteraard tot speculatie: verzorgt Witsel zondag de symbolische aftrap in Sclessin?",
+      "publishedAt": "2026-12-20T09:40:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Jelle Van Damme conseille Anderlecht : \"Il se noie pour l'instant\"",
+      "link": "https://www.walfoot.be/news/2026-12-20/jelle-van-damme-conseille-anderlecht-il-se-noie-pour-linstant",
+      "summary": "Jelle Van Damme a lancé une piste de transfert pour le moins surprenante au RSC Anderlecht. L'ancien défenseur estime que les Mauves devraient tenter de rapatrier Arthur Vermeeren à l'Antwerp. Une opération qui pourrait, selon lui, profiter aussi bien au milieu de terrain qu'au club bruxellois.",
+      "publishedAt": "2026-12-20T09:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Timmy Simons zag één bepaalde speler zijn kans grijpen bij KRC Genk",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-20/timmy-simons-zag-een-bepaalde-speler-zijn-kans-grijpen-bij-krc-genk",
+      "summary": "KRC Genk heeft eindelijk zijn eerste uitoverwinning van het seizoen te pakken. De Limburgers haalden het zaterdagavond met 2-3 op bezoek bij Sporting Charleroi. Timmy Simons genoot van de aanvallende prestaties van zijn ploeg, al zag hij met Rafiu Durosinmi ook een belangrijke speler geblesseerd uitvallen.",
+      "publishedAt": "2026-12-20T09:20:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Standard - Anderlecht, un Clasico à suivre en direct commenté",
+      "link": "https://www.walfoot.be/news/2026-12-20/standard-anderlecht-un-clasico-a-suivre-en-direct-commente",
+      "summary": "Le premier Clasico de la saison entre le Standard et le Sporting d'Anderlecht se disputera ce dimanche à Sclessin. Une affiche toujours très attendue, à suivre, comme de coutume, en direct commenté sur Walfoot.be.",
+      "publishedAt": "2026-12-20T09:15:00.000Z"
+    },
+    {
+      "type": "rss",
       "source": "Sky Sports - Football",
       "sourceSlug": "sky-sports-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Littler: I need to get winning feeling back",
-      "link": "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada",
-      "summary": "Luke Littler has admitted he needs to \"get the winning feeling back\" to defend his World Darts Championship title after a difficult three months.",
-      "publishedAt": "2026-12-19T23:50:00.000Z"
+      "title": "Starc, Carey limp off as Australia set record chase by New Zealand",
+      "link": "https://www.skysports.com/cricket/news/12040/13626004/mitchell-starc-alex-carey-suffer-injury-scares-for-australia-as-new-zealand-set-hosts-record-chase-in-bid-for-second-test-victory",
+      "summary": "Mitchell Starc and Alex Carey limped off with injuries as Australia's woes deepened on the fourth day of the second Test against New Zealand, who set the hosts a record 351 chase for victory.",
+      "publishedAt": "2026-12-20T09:13:00.000Z"
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "DE",
-      "flag": "🌍",
-      "title": "Harde woorden na Dortmund-zeperd: 'Alleen al om zijn domheid verdiende hij rood'",
-      "link": "https://www.vi.nl/nieuws/harde-woorden-na-dortmund-zeperd-alleen-al-om-zijn-domheid-verdiende-hij-rood",
-      "summary": "De rapen zijn gaar bij Borussia Dortmund nadat de koppositie werd verspeeld in de laatste wedstrijd van het kalenderjaar. Mede door twee rode kaarten speelde BVB een kansloze wedstrijd bij RB Leipzig en de eerste ontvanger van rood moest het na afloop ontgelden.",
-      "publishedAt": "2026-12-19T22:57:32.000Z"
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Une ancienne gloire de Sclessin pour donner le coup d'envoi de Standard - Anderlecht ?",
+      "link": "https://www.walfoot.be/news/2026-12-20/une-ancienne-gloire-de-sclessin-pour-donner-le-coup-denvoi-du-clasico-",
+      "summary": "Axel Witsel est de passage en région liégeoise ce week-end. L'ancien Diable Rouge a notamment été aperçu samedi au marché de Noël de Beyne-Heusay, commune dont son père, Thierry, est conseiller communal. Une présence qui suscite forcément quelques interrogations à quelques heures du Clasico entre le Standard et le Sporting d'Anderlecht : sera-t-il présent à Sclessin pour donner le coup d'envoi fictif ce dimanche ?",
+      "publishedAt": "2026-12-20T09:00:00.000Z"
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Veldman baalt: 'Nooit verwacht dat ik zó chagrijnig kon zijn na Utrecht-uit'",
-      "link": "https://www.vi.nl/nieuws/veldman-baalt-nooit-verwacht-dat-ik-zo-chagrijnig-kon-zijn-na-utrecht-uit",
-      "summary": "Na tien duels is de historische winstreeks van SC Heerenveen voorbij. Toen Robin Veldman twee jaar geleden werd aangesteld, had hij nooit verwacht dat hij zó chagrijnig zou kunnen zijn na een gelijkspel tegen FC Utrecht . De trainer vond dat de Friezen zichzelf veel tekort deden in De Galgenwaard. 'Dat overheerst.'",
-      "publishedAt": "2026-12-19T22:54:03.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Steve McClaren (65) duikt in League Two op als tussenpaus",
-      "link": "https://www.vi.nl/nieuws/steve-mcclaren-65-duikt-in-league-two-op-als-tussenpaus",
-      "summary": "Steve McClaren gaat er weer even achter komen hoe het is om trainer te zijn. De 65-jarige Engelsman is als interim-manager aangesteld bij Rotherham United.",
-      "publishedAt": "2026-12-19T22:50:31.000Z"
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Jelle Van Damme heeft verrassend transferadvies voor Anderlecht: \"Hij verzuipt bij Antwerp\"",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-20/jelle-van-damme-heeft-verrassend-transferadvies-voor-anderlecht-hij-verzuipt-bij-antwerp",
+      "summary": "Jelle Van Damme heeft een opmerkelijke transfersuggestie voor RSC Anderlecht. De voormalige verdediger vindt dat paars-wit Arthur Vermeeren bij Antwerp moet weghalen. Volgens hem zouden zowel de middenvelder als de Brusselse club daar beter van worden.",
+      "publishedAt": "2026-12-20T09:00:00.000Z"
     },
     {
       "type": "rss",
@@ -51,32 +194,65 @@
       "sourceSlug": "sky-sports-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Impressive Aspinall overcomes early scare as Kumar also wins",
-      "link": "https://www.skysports.com/darts/news/12040/13625735/world-darts-championship-nathan-aspinall-beats-jimmy-van-schie-as-nitin-kumar-and-danny-noppert-also-win",
-      "summary": "Nathan Aspinall overcame an early scare to produce the second highest average of the World Darts Championship so far to beat Jimmy van Schie 3-1 in the first round.",
-      "publishedAt": "2026-12-19T22:45:00.000Z"
+      "title": "Bears at Bills | Week Fifteen NFL highlights",
+      "link": "https://www.skysports.com/watch/video/13626003/chicago-bears-at-buffalo-bills-week-fifteen-nfl-highlights",
+      "summary": "Highlights of the Chicago Bears against the Buffalo Bills from Week 15 of the NFL season.",
+      "publishedAt": "2026-12-20T08:53:00.000Z"
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "ES",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
+      "link": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
+      "summary": "Beaten 4-3 by leaders Huddersfield, troubled Tykes are bottom of the third tier with no win in 17 league games It has been a running theme for Barnsley this season – they play well, but they do not win games. It has been the same old story since their last league victory on 2 September, 17 games ago. If Tykes fans thought they had suffered enough this season, a 4-3 home defeat by Yorkshire rivals Huddersfield on Saturday in a game they had led 2-0, and then looked to have nicked a point from, was the latest in a miserable run. It keeps them firmly bottom of the table, eight points from safety. With a litany of concerns in the boardroom, the opening 21 minutes between the best and worst sides in League One looked like they may provide a platform for a Barnsley recovery. Rylan Brownlie scored two, but was sent off in first-half stoppage time. The hosts, who went 3-2 down, then looked to have stolen a point through Makenzie Kirk, before Huddersfield nicked it at the death. Continue reading...",
+      "publishedAt": "2026-12-20T08:00:04.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "INT",
       "flag": "🌍",
-      "title": "Ook met tien man heeft Barcelona niets te vrezen van Real Sociedad",
-      "link": "https://www.vi.nl/nieuws/ook-met-tien-man-heeft-barcelona-niets-te-vrezen-van-real-sociedad",
-      "summary": "Ruim een helft met een man minder tegen een subtopper? Geen probleem voor Barcelona. De manschappen van Hansi Flick namen tegen Real Sociedad al vroeg een voorschot op de zege en hadden aan tien spelers genoeg om de drie punten over de streep te trekken. Raphinha (met een snelle dubbelslag) en João Cancelo (opmerkelijke manier van juichen) vielen op.",
-      "publishedAt": "2026-12-19T22:06:37.000Z"
+      "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
+      "link": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
+      "summary": "Alexandre Pato, Guillermo Ochoa and Leonardo were part of our 237-strong panel to decide this year’s best players As another year of football draws to a close we asked a large group of influential people to vote for their best male footballers of 2026. It has been another momentous 12 months, including the largest ever World Cup, Spain emerging victorious from the 39-day extravaganza. The voting panel as always is headed by a long list of former players including, this year, luminaries such as Leonardo, Dietmar Hamann, Fred, Oscar and Guillermo Ochoa. They are joined by coaches, assistant coaches and more than 200 top journalists from around the globe. Below is a full list of judges. Continue reading...",
+      "publishedAt": "2026-12-20T08:00:03.000Z"
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Nederlandse enclave bij Lommel: Konadu scoort, Seuntjens redt punt in extremis",
-      "link": "https://www.vi.nl/nieuws/nederlandse-enclave-bij-lommel-konadu-scoort-seuntjens-redt-punt-in-extremis",
-      "summary": "In de Eredivisie kwamen zaterdag onder meer AZ, Fortuna Sittard en SC Heerenveen in actie. In het buitenland was het de beurt aan Liverpool, Manchester City, Borussia Dortmund, Barcelona, AS Roma en Paris Saint-Germain. Het (inter)nationale voetbal volgde je in deze VI Live.",
-      "publishedAt": "2026-12-19T22:05:44.000Z"
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Haney calls out Garcia after beating Paro to unify titles",
+      "link": "https://www.skysports.com/boxing/news/12040/13625992/devin-haney-calls-out-ryan-garcia-after-defeating-liam-paro-by-unanimous-decision-to-wbo-ibf-welterweight-world-boxing-titles",
+      "summary": "Devin Haney beat Liam Paro by unanimous decision to unify the WBO and IBF welterweight titles - and then called out Ryan Garcia for his next fight.",
+      "publishedAt": "2026-12-20T07:33:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "South Africa 229-4 at lunch, England need six more wickets to win Test LIVE!",
+      "link": "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg",
+      "summary": "",
+      "publishedAt": "2026-12-20T07:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Allen stars as Bills clinch AFC East title while Seahawks beat Eagles",
+      "link": "https://www.skysports.com/nfl/news/12040/13625981/nfl-buffalo-bills-clinch-afc-east-title-with-win-over-chicago-bears-as-seattle-seahawks-beat-philadelphia-eagles",
+      "summary": "Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo their sixth AFC East title in seven years.",
+      "publishedAt": "2026-12-20T07:02:00.000Z"
     },
     {
       "type": "rss",
@@ -91,17 +267,6 @@
     },
     {
       "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
-      "link": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
-      "summary": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety. McClaren, Rotherham’s head of football since May this year, stepped in after the club dismissed their manager, Alex Bruce, and his assistant, Steve Agnew, in the wake of a 3-1 defeat at Port Vale. The Millers have suffered two relegations in three seasons, and have recorded three wins this season from 19 games. Continue reading...",
-      "publishedAt": "2026-12-19T21:28:20.000Z"
-    },
-    {
-      "type": "rss",
       "source": "BBC Sport - Football",
       "sourceSlug": "bbc-sport-football",
       "country": "UK",
@@ -110,17 +275,6 @@
       "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
       "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
       "publishedAt": "2026-12-19T20:17:15.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-      "link": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-      "summary": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of scoring on several occasions,” Cricket and Football Field reported, before Alf Farman struck for the Heathens on the half-hour. “After the restart Crewe pressed, [John] Pearson and [Billy] Lewis were conspicuous but had hard lines.” Newton Heath won 1-0. In their 17th game of the season, they had kept their first clean sheet. On Sunday, Manchester United go to the Premier League leaders, Arsenal. If they concede, they will equal the record of 16 games from the start of a season without a clean sheet they set in 1890-91, Newton Heath having become Manchester United in 1902. Continue reading...",
-      "publishedAt": "2026-12-19T20:00:45.000Z"
     },
     {
       "type": "rss",
@@ -168,39 +322,6 @@
     },
     {
       "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Gakpo double sees Liverpool jump to third in PL table",
-      "link": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
-      "publishedAt": "2026-12-19T19:39:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-      "link": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
-      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
-      "publishedAt": "2026-12-19T19:25:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "link": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-      "summary": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic Calvert-Lewin even missed a penalty, but none of it mattered. Leeds are 12 unbeaten at home in the Premier League, the longest run in the top flight, and are eyeing a European spot, aided by Fulham offering up festive gifts. Antonee Robinson picked up two unwanted cards for silly fouls, before Kenny Tete handed Leeds a penalty by sticking his arm in the air. The referee, Peter Bankes, got the decisions correct, with some help from technology. Continue reading...",
-      "publishedAt": "2026-12-19T17:34:56.000Z"
-    },
-    {
-      "type": "rss",
       "source": "The Guardian Football",
       "sourceSlug": "the-guardian-football",
       "country": "UK",
@@ -209,127 +330,6 @@
       "link": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
       "summary": "Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull. The Tigers arrived in buoyant form but proved more of the paper variety than the big cat. Erling Haaland’s double came in minutes 42 and 77 but Sergej Jakirovic’s men carried scant belief they could get something from the game until a consolation handed them four minutes from time via Gianluigi Donnarumma’s latest howler. The Italian goalkeeper fluffed a regulation pass out and instead fed Ilyas Ansah, who accepted the gift to halve the deficit. Continue reading...",
       "publishedAt": "2026-12-19T17:07:16.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "DE",
-      "flag": "🌍",
-      "title": "Maarten Vandevoordt fait tomber le leader en Bundesliga et s'offre un nouveau clean-sheet",
-      "link": "https://www.walfoot.be/news/2026-12-19/maarten-vandevoordt-fait-tomber-le-leader-en-bundesliga-et-soffre-un-nouveau-clean-sheet",
-      "summary": "Le RB Leipzig a battu le Borussia Dortmund, leader de la Bundesliga, ce samedi. Peu sollicité malgré la réputation de son adversaire, Maarten Vandevoordt a préservé ses filets inviolés pour la cinquième fois de la saison.",
-      "publishedAt": "2026-12-19T10:59:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "\"Quoiqu'il arrive, rien ne sera joué dimanche\" : David Hubert aborde confiant le choc contre le Club",
-      "link": "https://www.walfoot.be/news/2026-12-19/quoiquil-arrive-rien-ne-sera-joue-dimanche-david-hubert-aborde-confiant-le-choc-contre-le-club",
-      "summary": "David Hubert a abordé le choc au sommet de ce dimanche entre l'Union et le Club de Bruges. Si l'ambition du club bruxellois est bien sûr de porter son avance à 7 unités sur les &quot;Blauw en Zwart&quot;, le technicien sait que la saison est encore longue. Il se réjouit en tout cas du retour de plusieurs absents.",
-      "publishedAt": "2026-12-19T10:30:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Un partage spectaculaire mais de nouveaux regrets pour la RAAL La Louvière",
-      "link": "https://www.walfoot.be/news/2026-12-19/un-partage-spectaculaire-mais-de-nouveaux-regrets-pour-la-raal-la-louviere",
-      "summary": "Le grisonnant Ralf Seuntjens a évité que la dernière de son entraîneur Lee Johnson ne se ponctue sur une défaite. Mais ce but tardif de Lommel frustre encore une équipe de la RAAL La Louvière qui passe pour la deuxième semaine consécutive tout près d'une victoire importante.",
-      "publishedAt": "2026-12-19T10:10:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Seuntjens bezorgt Lommel in extremis een punt na spektakelstuk tegen La Louvière",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-19/seuntjens-bezorgt-lommel-in-extremis-een-punt-na-spektakelstuk-tegen-la-louviere",
-      "summary": "Lommel SK en RAAL La Louvière hebben de punten gedeeld na een bijzonder spectaculaire wedstrijd. De Limburgers leken lange tijd op weg naar de overwinning, maar zagen de bezoekers in de slotfase op en over hen gaan. Uiteindelijk bezorgde Ralf Seuntjens zijn ploeg diep in de toegevoegde tijd alsnog een 3-3-gelijkspel.",
-      "publishedAt": "2026-12-19T09:50:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Charleroi s'incline à domicile et enchaîne un quatrième match sans succès",
-      "link": "https://www.walfoot.be/news/2026-12-19/charleroi-sincline-a-domicile-et-enchane-un-quatrieme-match-sans-succes",
-      "summary": "Sèchement battu par Anderlecht dimanche passé, Charleroi n'a pas réussi sa dernière de l'année à domicile contre le Racing Genk. Les Limbourgeois ont signé un précieux succès (2-3) qui pourrait profiter aux deux rivaux des &quot;Zèbres&quot; : Anderlecht et La Gantoise qui doivent encore jouer ce dimanche.",
-      "publishedAt": "2026-12-19T09:47:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Genk haalt opgelucht adem na bijzonder spannende slotfase op Mambourg",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-19/genk-haalt-opgelucht-adem-na-bijzonder-spannende-slotfase-op-mambourg",
-      "summary": "KRC Genk heeft drie belangrijke punten gepakt op bezoek bij Sporting Charleroi. De Limburgers haalden het met 2-3 na een wedstrijd waarin ze vooral vlak na de rust het verschil maakten. In de slotminuten gaven de bezoekers hun dubbele voorsprong nog bijna uit handen.",
-      "publishedAt": "2026-12-19T09:45:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "IT",
-      "flag": "🌍",
-      "title": "Heeft Kevin De Bruyne zijn laatste wedstrijd voor Napoli al gespeeld? Italiaans nieuws spreekt boekdelen",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-19/heeft-kevin-de-bruyne-zijn-laatste-wedstrijd-voor-napoli-al-gespeeld-italiaans-nieuws-spreekt-boekdelen",
-      "summary": "Heeft Kevin De Bruyne zijn laatste wedstrijd voor Napoli al gespeeld? De Rode Duivel ontbreekt in de selectie voor de verplaatsing naar Atalanta, de laatste wedstrijd van het kalenderjaar. Ondertussen komt een wintertransfer naar PSV steeds dichterbij.",
-      "publishedAt": "2026-12-19T09:20:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "🎥 Challenger Pro League : Les Francs Borains s'imposent au Club NXT et retrouvent (provisoirement) le top 5",
-      "link": "https://www.walfoot.be/news/2026-12-19/-challenger-pro-league-les-francs-borains-simposent-au-club-nxt-et-retrouvent-provisoirement-le-top-5",
-      "summary": "Alors qu'ils restaient sur un 2/12, les Francs Borains ont été prendre trois précieuses unités sur la pelouse du Club NXT. Le club wallon retrouve provisoirement le top 5 de la Challenger Pro League avant le match du Sporting Hasselt ce dimanche.",
-      "publishedAt": "2026-12-19T09:18:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Anderlecht en Club Brugge volgden hem, nu laat Mourinho hem debuteren bij Real Madrid",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-19/anderlecht-en-club-brugge-volgden-hem-nu-laat-mourinho-hem-debuteren-bij-real-madrid",
-      "summary": "José Mourinho liet donderdag met Oscar Naasei een jonge Ghanese verdediger debuteren bij Real Madrid. Opvallend genoeg had de 21-jarige voetballer enkele jaren geleden ook in België kunnen belanden. Zowel Anderlecht als Club Brugge had hem destijds op de radar staan.",
-      "publishedAt": "2026-12-19T09:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "Opvallend: Tactische ingreep van Wouter Vrancken helpt Hearts aan meer dan een miljoen euro",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-19/opvallend-tactische-ingreep-van-wouter-vrancken-helpt-hearts-aan-meer-dan-een-miljoen-euro",
-      "summary": "Wouter Vrancken heeft met Heart of Midlothian Schotse voetbalgeschiedenis geschreven. De club verzekerde zich donderdag tegen Pafos van Europees voetbal na de winterstop. Een geslaagde tactische ingreep van de Belgische trainer speelde daarin een belangrijke rol, zo blijkt.",
-      "publishedAt": "2026-12-19T08:45:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "World Darts Championship schedule: Littler and Greaves headline Sunday",
-      "link": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts.",
-      "publishedAt": "2026-12-18T10:30:00.000Z"
     }
   ]
 }
