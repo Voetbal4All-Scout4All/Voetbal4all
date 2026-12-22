@@ -1,16 +1,27 @@
 {
-  "generatedAt": "2026-12-22T18:57:07.245Z",
+  "generatedAt": "2026-12-22T23:45:09.639Z",
   "items": [
     {
       "type": "rss",
-      "source": "BBC Sport - Football",
-      "sourceSlug": "bbc-sport-football",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Buijs slaat alarm: 'Op deze manier gaan we dit niet een heel jaar volhouden'",
+      "link": "https://www.vi.nl/nieuws/buijs-in-mineur-als-je-de-tweede-seizoenshelft-met-dit-groepje-moet-spelen",
+      "summary": "Danny Buijs vindt dat er in januari spelers bij moeten komen bij Fortuna Sittard, om na de winterstop niet alsnog in een degradatiestrijd verwikkeld te raken. De trainer vreest voor een verval op basis van de laatste weken.",
+      "publishedAt": "2026-12-22T22:45:01.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Ruiz leaves Brighton after only four months",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-      "publishedAt": "2026-12-22T18:54:36.000Z"
+      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+      "link": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+      "summary": "Italian feels side deserved spot-kick against Liverpool Tottenham without a penalty in league for 19 months Roberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated style to win penalties. The Spurs head coach continues to lament his side not being awarded a spot-kick at Liverpool on Saturday when Destiny Udogie was clipped by Bradley Barcola with the score at 1-1. Liverpool went on to win 2-1. Continue reading...",
+      "publishedAt": "2026-12-22T22:30:15.000Z"
     },
     {
       "type": "rss",
@@ -18,10 +29,98 @@
       "sourceSlug": "voetbal-international",
       "country": "ES",
       "flag": "🌍",
-      "title": "Lamine Yamal is van buitenaards niveau: 'Hij staat ver boven de rest'",
-      "link": "https://www.vi.nl/video/lamine-yamal-is-van-buitenaards-niveau-hij-staat-ver-boven-de-rest",
-      "summary": "Lamine Yamal behoort inmiddels tot de absolute wereldtop en blijft op jonge leeftijd verbazen met zijn uitzonderlijke kwaliteiten. Süleyman Öztürk is zo onder de indruk van de Spanjaard dat hij hem zelfs niet heeft opgenomen in zijn topvijf favoriete spelers van 2026. Volgens hem bevindt Lamine Yamal zich inmiddels op een eigen niveau.",
-      "publishedAt": "2026-12-22T18:37:50.000Z"
+      "title": "Pedri is als rode wijn: 'Hij heeft een rustgevend effect'",
+      "link": "https://www.vi.nl/video/pedri-is-als-rode-wijn-hij-heeft-een-rustgevend-effect",
+      "summary": "Pedri is een van de favoriete spelers van Süleyman Öztürk. De middenvelder van Barcelona geeft hem een bijzonder rustgevend gevoel wanneer hij naar voetbal kijkt. In Rondje Buitenland legt Süleyman uit waarom hij zo kan genieten van de Spanjaard. Daarnaast bespreekt hij samen met Bas van den Hoven en Matthijs Vegter ook de rol van Pedri in het Spaanse nationale elftal.",
+      "publishedAt": "2026-12-22T22:15:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Hoe (on)mogelijkheden Dick Schreuder naar de uitgang leiden bij NEC",
+      "link": "https://www.vi.nl/pro/hoe-on-mogelijkheden-dick-schreuder-naar-de-uitgang-leiden-bij-nec",
+      "summary": "Een bijzonder kalenderjaar eindigt voor NEC met een dreun. Het mogelijke vertrek van Dick Schreuder naar de Verenigde Staten voelt voor supporters als een donderslag bij heldere hemel. De succestrainer is op weg naar Sporting Kansas City. Waarom een op het eerste oog niet zo indrukwekkende stap toch bij de persoon Schreuder past.",
+      "publishedAt": "2026-12-22T22:10:04.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "IT",
+      "flag": "🌍",
+      "title": "Eerste prijs voor Taylor en Noslin: Lazio klopt Inter in Supercoppa",
+      "link": "https://www.vi.nl/nieuws/eerste-prijs-voor-taylor-en-noslin-lazio-klopt-inter-in-supercoppa",
+      "summary": "Lazio heeft de 39ste editie van de Italiaanse Supercoppa gewonnen. Met Kenneth Taylor en Tijjani Noslin in de basis was de koploper van de Serie A in San Siro met 2-1 te sterk voor Internazionale. Gustav Isaksen werd de matchwinner.",
+      "publishedAt": "2026-12-22T22:01:42.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Drukke dagen op komst voor NEC, Heerenveen houdt rekening met vertrek tweetal",
+      "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transfers-en-geruchten-in-nederland-eredivisie-en-kkd",
+      "summary": "De transfermarkt is gesloten, maar nieuws is er altijd. In dit blog blijf je op de hoogte van alle transfers en transfergeruchten bij en rond clubs in de Eredivisie en de Keuken Kampioen Divisie. Bekijk hier ons blog voor de transferperikelen in het buitenland .",
+      "publishedAt": "2026-12-22T21:48:22.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "link": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "summary": "Barry closes in on first senior managerial role Gary O’Neil was sacked after 4-0 loss by Brighton Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Premier League season. Talks are understood to be ongoing between Ipswich, Barry and the Football Association to rubber-stamp the 40-year-old’s first senior managerial role. Should all parties reach agreement Barry will replace Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton brought up 10 games without a win for the relegation strugglers. They are 19th in the top flight, although only a point from safety, and better was expected after a hefty summer spend of around £200m. Continue reading...",
+      "publishedAt": "2026-12-22T20:58:10.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "BBC Sport - Football",
+      "sourceSlug": "bbc-sport-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+      "publishedAt": "2026-12-22T20:19:51.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "BBC Sport - Football",
+      "sourceSlug": "bbc-sport-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Man Utd consider move for England striker Toney",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+      "publishedAt": "2026-12-22T19:46:42.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "BBC Sport - Football",
+      "sourceSlug": "bbc-sport-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "publishedAt": "2026-12-22T19:28:20.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "link": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are the go-to metric for accusing a club or player of not giving their all. If a side have lost badly and have poor physical data, a pundit will highlight this in their post-match analysis. Yet there is no real correlation between the kilometres a team log and where they finish in the Premier League table. Arsenal were third for distance covered when winning the league in 2025-26 but Liverpool were 16th when doing likewise the year before. Burnley, Leeds and Newcastle were among the top six clubs for distance last season yet finished in the bottom half of the table. The metric has no predictive power across a whole campaign. Continue reading...",
+      "publishedAt": "2026-12-22T19:00:11.000Z"
     },
     {
       "type": "rss",
@@ -36,28 +135,6 @@
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "'Man Utd richt vizier op Toney, Seedorf raakt sterkhouder kwijt'",
-      "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transfers-en-geruchten-in-het-buitenland",
-      "summary": "De winterse transferwindow komt er weer aan. Clubs zijn momenteel bezig om versterkingen in kaart te brengen. Volg al het transfernieuws en alle geruchten in onderstaand blog. Bekijk hier ons blog voor de perikelen in Nederland.",
-      "publishedAt": "2026-12-22T18:18:30.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Gigantisch gokschandaal in Mexico: spelers samen honderd jaar geschorst",
-      "link": "https://www.vi.nl/nieuws/gigantisch-gokschandaal-in-mexico-spelers-honderd-jaar-geschorst",
-      "summary": "Tien voetballers in Mexico zijn samen voor honderd jaar geschorst wegens matchfixing en gokken. De tuchtcommissie van de Mexicaanse voetbalbond deelde schorsingen uit van twee tot achttien jaar.",
-      "publishedAt": "2026-12-22T18:06:35.000Z"
-    },
-    {
-      "type": "rss",
       "source": "BBC Sport - Football",
       "sourceSlug": "bbc-sport-football",
       "country": "UK",
@@ -66,28 +143,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "publishedAt": "2026-12-22T17:58:06.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Mario Been heeft duidelijke boodschap voor Feyenoord-leiding",
-      "link": "https://www.vi.nl/video/mario-been-heeft-duidelijke-boodschap-voor-feyenoord-leiding",
-      "summary": "Mario Been vindt dat Feyenoord in de winterstop moet ingrijpen om het seizoen nog te redden. In de Dick Voormekaar Podcast adviseert de oud-trainer en voormalig speler de clubleiding om te beginnen met het aantrekken van een ervaren spits en pleit daarnaast voor een interim-trainer. Verder bespreken Martijn Krabbendam en Michel van Egmond de situatie bij Feyenoord.",
-      "publishedAt": "2026-12-22T17:45:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "ES",
-      "flag": "🌍",
-      "title": "Bellingham benoemd tot ereburger van geboortegemeente Dudley",
-      "link": "https://www.vi.nl/nieuws/bellingham-benoemd-tot-ereburger-van-geboortegemeente-dudley",
-      "summary": "Jude Bellingham is benoemd tot ereburger van de Engelse gemeente Dudley. De middenvelder van Real Madrid nam de onderscheiding dinsdag in ontvangst tijdens een ceremonie in het Black Country Living Museum.",
-      "publishedAt": "2026-12-22T17:37:08.000Z"
     },
     {
       "type": "rss",
@@ -108,19 +163,8 @@
       "flag": "🇬🇧",
       "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
       "link": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after completing a shock transfer deal with the NWSL side. The Guardian revealed on Monday the English club’s interest in bringing the Australia striker back to Chelsea, with whom she scored a club record-equalling 116 goals in all competitions during her six-and-a-half-year spell between 2020 and the summer of 2026. Continue reading...",
+      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side. It was revealed on Monday that Chelsea were interested in bringing back the Australia striker, for whom she scored a club record-equalling 116 goals in all competitions during her six-and-a-half-year spell between 2020 and the summer of 2026. Continue reading...",
       "publishedAt": "2026-12-22T16:32:04.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "BBC Sport - Football",
-      "sourceSlug": "bbc-sport-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-      "publishedAt": "2026-12-22T16:30:02.000Z"
     },
     {
       "type": "rss",
@@ -168,28 +212,6 @@
     },
     {
       "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-      "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday. Bellingham, whose home town of Stourbridge is part of the West Midlands borough, attended the ceremony at the Black Country Living Museum with his parents, Mark and Denise. The 23-year-old also took his grandmother on a tour of the open-air museum in a vintage car. Continue reading...",
-      "publishedAt": "2026-12-22T15:49:52.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "INT",
-      "flag": "🌍",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the supreme court on Tuesday. In an Instagram post after the supreme court ruling, Hermoso wrote: “After three years I can finally say it and we can all say it, written out in full and in capital letters: IT’S OVER.” Continue reading...",
-      "publishedAt": "2026-12-22T15:47:35.000Z"
-    },
-    {
-      "type": "rss",
       "source": "BBC Sport - Football",
       "sourceSlug": "bbc-sport-football",
       "country": "INT",
@@ -201,124 +223,14 @@
     },
     {
       "type": "rss",
-      "source": "BBC Sport - Football",
-      "sourceSlug": "bbc-sport-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Man City appeal hearing concludes - this is what happens now",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
-      "publishedAt": "2026-12-22T10:39:11.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
-      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "summary": "Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "publishedAt": "2026-12-22T08:00:06.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "KAA Gent sleept zich naar Nieuwjaar, maar mag het op wat hopen in 2027?",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/kaa-gent-sleept-zich-naar-nieuwjaar-maar-mag-het-op-wat-hopen-in-2027",
-      "summary": "KAA Gent en het jaar 2026, geslaagd of niet? De cijfers zeggen één ding, de realiteit misschien iets anders. Want uiteindelijk staan de Buffalo's nog steeds tussen de mensen, al was het de laatste weken wel slepen naar het einde van de competitie.",
-      "publishedAt": "2026-12-22T06:50:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "DE",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "IT",
       "flag": "🌍",
-      "title": "Jürgen Klopp kijkt enorm uit naar duel met Rode Duivels en heeft ook iets te zeggen over Bayern van Kompany",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/jurgen-klopp-kijkt-enorm-uit-naar-duel-met-rode-duivels-en-heeft-ook-iets-te-zeggen-over-bayern-van-kompany",
-      "summary": "De confrontatie met de Rode Duivels in maart wordt voor Jürgen Klopp een wedstrijd met een bijzondere betekenis. De Duitse bondscoach keert voor de kwartfinale van de Nations League terug naar het stadion van Borussia Dortmund, waar hij enkele van de grootste successen uit zijn trainerscarrière beleefde. In een interview blikt hij vooruit op die wedstrijd en neemt hij het ook op voor het Bayern München van Vincent Kompany.",
-      "publishedAt": "2026-12-22T06:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "\"Le Standard est dans mon ADN\" : un ex-talent du club aimerait retrouver Sclessin",
-      "link": "https://www.walfoot.be/news/2026-12-22/le-standard-est-dans-mon-adn-un-ex-talent-du-club-aimerait-retrouver-sclessin",
-      "summary": "Damjan Pavlovic aimerait retrouver le championnat belge dans les prochaines années. Le milieu de terrain, qui porte actuellement les couleurs de Rodez en France, n'écarte pas la possibilité de revenir au Standard, où il a effectué une partie de sa formation.",
-      "publishedAt": "2026-12-22T06:30:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "OFFICIEEL: Rik De Mil krijgt voormalige trainer van Club Brugge naast zich op de bank",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/officieel-rik-de-mil-krijgt-voormalige-trainer-van-club-brugge-naast-zich-op-de-bank",
-      "summary": "Michiel Jonckheere heeft niet lang zonder job gezeten na zijn ontslag bij KV Kortrijk. De trainer gaat opnieuw aan de slag in de Jupiler Pro League, zij het ditmaal niet als hoofdcoach. Bij KAA Gent wordt hij de nieuwe assistent van Rik De Mil, waar hij de plaats inneemt van Hans Cornelis.",
-      "publishedAt": "2026-12-22T06:20:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Le président de la RAAL est clair : \"Je n'ai pas envie qu'il y ait des Ultras d'autres clubs dans notre stade\"",
-      "link": "https://www.walfoot.be/news/2026-12-22/le-president-de-la-raal-est-clair-jenai-pas-envie-quil-y-ait-des-ultras-dautres-clubs-dans-notre-stade",
-      "summary": "La relation entre la RAAL et une partie de ses supporters est entrée dans une phase de turbulence. La question du parcage visiteur revient régulièrement.",
-      "publishedAt": "2026-12-22T06:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Dispuut rond Biancone krijgt vervolg: Vanhaezebrouck reageert op broer van Anderlecht-verdediger",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/dispuut-rond-biancone-krijgt-vervolg-vanhaezebrouck-reageert-op-broer-van-anderlecht-verdediger",
-      "summary": "Guilian Biancone beroert de gemoederen en dat is niet enkel aan hemzelf gelegen. Nadat analist Hein Vanhaezebrouck zich kritisch had uitgelaten over de verdediger, nam diens broer Morgan Biancone het op sociale media voor hem op. Ook Filip Joos en Steven Defour kregen daarbij een reactie.",
-      "publishedAt": "2026-12-22T06:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Superprof bij Anderlecht! Helemaal vergeten, maar... \"Ik weet dat het kan klikken met Vitor Bruno\"",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/superprof-bij-anderlecht-helemaal-vergeten-maar-ik-weet-dat-het-kan-klikken-met-vitor-bruno",
-      "summary": "Alexis Flips is bij Anderlecht uit beeld verdwenen voor de A-ploeg, maar van opgeven is geen sprake. De 26-jarige Fransman maakt momenteel het mooie weer bij de Futures en blijft zich bijzonder professioneel gedragen. Ondanks een moeilijke periode wil hij nog altijd zijn kans afdwingen in het Lotto Park.",
-      "publishedAt": "2026-12-22T05:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Roberto Martinez ne fera pas comme avec les Diables : sa première intervention fait parler aux États-Unis",
-      "link": "https://www.walfoot.be/news/2026-12-22/roberto-martinez-ne-fera-pas-comme-avec-les-diables-sa-premiere-intervention-fait-parler-aux-tats-unis",
-      "summary": "Roberto Martinez a été présenté à la presse amércaine la nuit dernière. Au pays de l'Oncle Sam, un sujet est sur toutes les lèvres : la possibilité de voir Thierry Henry être intégré au staff.",
-      "publishedAt": "2026-12-22T05:30:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Sélectionné par Rudi Garcia mais perdu pour le football belge : \"Un talent à la Camavinga\"",
-      "link": "https://www.walfoot.be/news/2026-12-22/selectionne-par-rudi-garcia-mais-perdu-pour-le-football-belge-un-talent-a-la-camavinga",
-      "summary": "Jorthy Mokio continue de faire parler aux Pays-Bas. Guus Hiddink est particulièrement impressionné par le grand talent de l’Ajax. L’entraîneur néerlandais compare même le milieu de terrain à Eduardo Camavinga. Des éloges remarquables pour un joueur qui a, pour l’instant, tourné le dos aux Diables Rouges.",
-      "publishedAt": "2026-12-22T05:00:00.000Z"
+      "title": "Mais qui va arrêter la Lazio ? Gennaro Gattuso fait tomber l'Inter en Supercoupe d'Italie",
+      "link": "https://www.walfoot.be/news/2026-12-22/mais-qui-va-arreter-la-lazio-gennaro-gattuso-fait-tomber-linter-en-supercoupe-ditalie",
+      "summary": "La Lazio a remporté la Supercoupe d'Italie en battant l'Inter Milan 2-1. Gustav Isaksen a inscrit les deux buts de l'équipe de Gennaro Gattuso.",
+      "publishedAt": "2026-12-22T10:30:00.000Z"
     },
     {
       "type": "rss",
@@ -326,10 +238,98 @@
       "sourceSlug": "walfoot",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Domenico Tedesco avait déjà tenté le coup durant l'été : un Diablotin toujours convoité pour janvier",
-      "link": "https://www.walfoot.be/news/2026-12-22/domenico-tedesco-avait-deja-tente-le-coup-durant-lete-un-diablotin-toujours-convoite-pour-janvier",
-      "summary": "Mathias Delorge pourrait vivre une aventure à l'étranger. Le milieu de terrain de 22 ans de La Gantoise est suivi par Bologne, qui cherche à renforcer son entrejeu en janvier. Le club italien souhaite recruter un joueur immédiatement opérationnel et a également jeté son dévolu sur lui.",
-      "publishedAt": "2026-12-22T04:30:00.000Z"
+      "title": "Lucas Stassin déjà sur le départ à Séville ? Une drôle de proposition en préparation",
+      "link": "https://www.walfoot.be/news/2026-12-22/lucas-stassin-deja-sur-le-depart-a-seville-une-drole-de-proposition-en-preparation",
+      "summary": "En difficulté au FC Séville, Lucas Stassin pourrait retrouver son ancien club plus tôt que prévu. L'AS Saint-Étienne étudierait une solution pour récupérer l'attaquant belge cet hiver.",
+      "publishedAt": "2026-12-22T10:15:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "La presse italienne l'a très mauvaise : Kevin De Bruyne se fait démolir pour ses probables adieux à Naples",
+      "link": "https://www.walfoot.be/news/2026-12-22/la-presse-italienne-la-tres-mauvaise-kevin-de-bruyne-se-fait-demolir-pour-ses-probables-adieux-a-naples",
+      "summary": "Kevin De Bruyne a probablement disputé son dernier match avec Naples, mais la presse italienne ne lui offre pas de beaux adieux. Le quotidien La Repubblica démolit son transfert et estime que Naples a lésé un autre cadre en le recrutant.",
+      "publishedAt": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "IT",
+      "flag": "🌍",
+      "title": "Afscheid in mineur: De Bruyne al terug naar België vertrokken en krijgt in Italië nog een stevige trap na",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/afscheid-in-mineur-de-bruyne-al-terug-naar-belgie-vertrokken-en-krijgt-in-italie-nog-een-stevige-trap-na",
+      "summary": "Kevin De Bruyne lijkt zijn laatste wedstrijd voor Napoli gespeeld te hebben, maar een mooi afscheid wordt hem in de Italiaanse pers niet gegund. De Italiaanse kwaliteitskrant La Repubblica maakt brandhout van zijn transfer en vindt dat Napoli met zijn komst een andere sterkhouder tekortgedaan heeft.",
+      "publishedAt": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Ferme opdoffer op komst voor Nicky Hayen",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/ferme-opdoffer-op-komst-voor-nicky-hayen",
+      "summary": "Nicky Hayen dreigt naast een nieuwe uitdaging in het buitenland te grijpen. De voormalige trainer van Club Brugge en KRC Genk was een van de voornaamste kandidaten om bij AIK Stockholm aan de slag te gaan. De Zweedse club lijkt ondertussen echter dicht bij een akkoord met een andere trainer te staan.",
+      "publishedAt": "2026-12-22T09:45:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "\"J'ai décroché ma première sélection ici\" : même remplaçant, il préfère Anderlecht à son ancien club",
+      "link": "https://www.walfoot.be/news/2026-12-22/jai-decroche-ma-premiere-selection-ici-meme-remplacant-il-prefere-anderlecht-a-son-ancien-club",
+      "summary": "Arrivé à Anderlecht l'été dernier en provenance de Frosinone pour 600 000 euros, Ilias Koutsoupias a expliqué pourquoi il était heureux d'avoir rejoint les Mauves malgré son temps de jeu actuel.",
+      "publishedAt": "2026-12-22T09:40:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Roberto Martínez kiest in de VS voor opvallende aanpak: eerste persmoment zet de toon",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/roberto-martnez-kiest-in-de-vs-voor-opvallende-aanpak-eerste-persmoment-zet-de-toon",
+      "summary": "Roberto Martínez is voorgesteld als nieuwe bondscoach van de Verenigde Staten. In zijn eerste persconferentie gaf de ex-bondscoach van de Rode Duivels meteen aan dat hij zich in Atlanta zal vestigen. Een hereniging met Thierry Henry lijkt voorlopig niet aan de orde.",
+      "publishedAt": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "ES",
+      "flag": "🌍",
+      "title": "\"Je traverse une période difficile\" : un coéquipier de Courtois n'a plus la cote au Real Madrid",
+      "link": "https://www.walfoot.be/news/2026-12-22/je-traverse-une-periode-difficile-un-coequipier-de-courtois-na-plus-la-cote-au-real-madrid",
+      "summary": "Vinicius Junior joue moins depuis l'arrivée de José Mourinho au Real Madrid. Le coéquipier de Thibaut Courtois a reconnu ne pas être satisfait de sa saison.",
+      "publishedAt": "2026-12-22T09:20:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Besnik Hasi verrast vriend en vijand in Turkije, met dank aan voormalige JPL-doelpuntenmachine",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/besnik-hasi-verrast-vriend-en-vijand-in-turkije-met-dank-aan-voormalige-jpl-doelpuntenmachine",
+      "summary": "Besnik Hasi heeft zijn draai gevonden in Turkije. De ex-trainer van Anderlecht leidt promovendus Amedspor naar een opvallende vierde plaats, met voormalig Gent-spits Gift Orban als absolute blikvanger.",
+      "publishedAt": "2026-12-22T09:15:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Lommel dreigt voormalige publiekslieveling definitief kwijt te spelen na mislukte terugkeer",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-22/lommel-dreigt-voormalige-publiekslieveling-definitief-kwijt-te-spelen-na-mislukte-terugkeer",
+      "summary": "Lommel SK dreigt tijdens de wintermercato definitief afscheid te moeten nemen van Sam de Grand. De Nederlandse linksachter keerde afgelopen zomer op huurbasis terug naar de Limburgers, maar kwam door blessureleed nauwelijks aan spelen toe. Zijn werkgever AZ wil hem nu vervroegd terughalen naar Alkmaar.",
+      "publishedAt": "2026-12-22T09:00:00.000Z"
     }
   ]
 }
