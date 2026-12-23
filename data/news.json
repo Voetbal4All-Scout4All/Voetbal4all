@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-22T23:45:09.639Z",
+  "generatedAt": "2026-12-23T05:22:33.000Z",
   "items": [
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Sky secures 2027 British & Irish Lions Women's, 2029 Men's tours of NZ",
+      "link": "https://www.skysports.com/rugby-union/news/12040/13622278/british-and-irish-lions-sky-sports-secures-rights-to-2027-howden-womens-and-2029-mens-tours-of-new-zealand",
+      "summary": "Sky Sports has secured the rights to the historic first Howden British & Irish Lions Women's tour of New Zealand in 2027, as well as the Men's tour to New Zealand in 2029.",
+      "publishedAt": "2026-12-23T00:01:00.000Z"
+    },
     {
       "type": "rss",
       "source": "Voetbal International",
@@ -187,17 +198,6 @@
       "link": "https://www.skysports.com/football/news/12040/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
       "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
       "publishedAt": "2026-12-22T16:15:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Man Utd consider Toney move as January striker search intensifies",
-      "link": "https://www.skysports.com/football/news/12040/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
-      "summary": "Manchester United are considering a January move for England striker Ivan Toney as they look to strengthen their attacking options.",
-      "publishedAt": "2026-12-22T16:00:00.000Z"
     },
     {
       "type": "rss",
