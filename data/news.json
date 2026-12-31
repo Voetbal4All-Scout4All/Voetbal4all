@@ -1,16 +1,214 @@
 {
-  "generatedAt": "2026-12-31T00:56:18.505Z",
+  "generatedAt": "2026-12-31T07:46:51.421Z",
   "items": [
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "À la croisée des chemins, Anderlecht sait ce qu'il ne veut plus revivre : \"C’est un véritable enjeu\"",
+      "link": "https://www.walfoot.be/news/2026-12-31/-la-croisee-des-chemins-anderlecht-sait-ce-quil-ne-veut-plus-revivre-cest-un-veritable-enjeu",
+      "summary": "Revenu à Neerpede après son passage à l'Antwerp, Jean Kindermans se sent à nouveau dans son élément à Neerpede. Il voit grand pour l'académie du Sporting, mais plus largement pour tout le club.",
+      "publishedAt": "2026-12-31T07:40:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "'Een aanvallende versterking voor Ajax is geen uitgemaakte zaak'",
+      "link": "https://www.vi.nl/video/een-aanvallende-versterking-voor-ajax-is-geen-uitgemaakte-zaak",
+      "summary": "Ajax-watcher Lentin Goodijk gaat in VI ZSM in op de laatste ontwikkelingen bij Ajax. Ook de zoektocht naar versterkingen komt ter sprake. Is het denkbaar dat de club nieuwe aanvallers gaat aantrekken?",
+      "publishedAt": "2026-12-31T07:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Op het Kiel spreken ze nu over Kinpoudou Olympisch Stadion: Beerschot-supporters reageren",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-31/op-het-kiel-spreken-ze-nu-over-kinpoudou-olympisch-stadion-beerschot-supporters-reageren",
+      "summary": "Beerschot is op sportief gebied een machine geworden in de Challenger Pro League. Zonder inzinking in 2027 stevent het af op de promotie naar de hoogste klasse en ook commercieel dient een en ander mee te evolueren. Zo zorgt de steeds groter wordende impact van de Japanse eigenaars voor een naamsverandering van het stadion.",
+      "publishedAt": "2026-12-31T07:27:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "FR",
+      "flag": "🌍",
+      "title": "Australia coach urges Smith to play on - and says Lyon 'in plans' for India",
+      "link": "https://www.skysports.com/cricket/news/12040/13628819/australia-coach-urges-steve-smith-to-play-on-amid-retirement-rumours-says-nathan-lyon-in-plans-for-india-test-tour",
+      "summary": "Australia coach Andrew McDonald has urged Steve Smith to play on after rumours that the batting great is considering retiring.",
+      "publishedAt": "2026-12-31T07:20:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Tous les matchs de Bruges passés à la loupe : comment Alfred Schreuder se préparait depuis...neuf mois",
+      "link": "https://www.walfoot.be/news/2026-12-31/tous-les-matchs-de-bruges-passes-a-la-loupe-comment-alfred-schreuder-se-preparait-depuisneuf-mois",
+      "summary": "Le Club de Bruges va donc débuter 2027 avec Alfred Schreuder sur son banc. Une surprise ? Pas forcément : le principal intéressé se préparait de longue date.",
+      "publishedAt": "2026-12-31T07:20:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Ruime zege op tien man Aston Villa maakt Carragher niet gerust om Liverpool",
+      "link": "https://www.vi.nl/nieuws/liverpool-wint-maar-neemt-zorgen-niet-weg",
+      "summary": "Liverpool boekte woensdagavond een ruime overwinning op bezoek bij Aston Villa, maar analyticus Jamie Carragher was na afloop allerminst alleen maar positief.",
+      "publishedAt": "2026-12-31T07:18:17.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "'Schreuder heeft zich minutieus voorbereid op comeback als trainer van Club Brugge'",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-31/schreuder-heeft-zich-minutieus-voorbereid-op-comeback-als-trainer-van-club-brugge",
+      "summary": "Alfred Schreuder zal allesbehalve onvoorbereid beginnen aan zijn taak om Club Brugge opnieuw kampioen te maken. Ook de huidige spelerskern van Club Brugge kent de Nederlander - op voetbalgebied - door en door.",
+      "publishedAt": "2026-12-31T07:09:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "link": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances have suggested Arsenal need something different. They are targeting Antonio Nusa but the Norway forward will not come cheap: RB Leipzig value him at €100m (£83.5m) and have said he won’t be sold in January. Arsenal have also been linked with Brentford’s Kevin Schade and Alphadjo Cisse of Milan. Arteta has insisted the club will only sign players who improve his squad. Rekindling their interest in Vinícius Júnior seems unlikely despite the Brazilian being out of favour at Real Madrid. Martín Zubimendi is one to watch given the Spain midfielder has rarely featured this season and has interest from La Liga clubs. Ed Aarons Continue reading...",
+      "publishedAt": "2026-12-31T07:00:46.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Le Stade Verviétois, en difficulté financière, est en discussions avec un investisseur",
+      "link": "https://www.walfoot.be/news/2026-12-31/le-stade-vervietois-en-difficulte-financiere-est-en-discussions-avec-un-investisseur",
+      "summary": "Malgré sa belle forme sportive, le Stade Verviétois est en difficulté en coulisses. Le club cherche des investisseurs, et est déjà en discussions avec un candidat intéressé.",
+      "publishedAt": "2026-12-31T07:00:00.000Z"
+    },
     {
       "type": "rss",
       "source": "Sky Sports - Football",
       "sourceSlug": "sky-sports-football",
       "country": "UK",
       "flag": "🇬🇧",
-      "title": "Kilmarnock 2-1 Falkirk",
-      "link": "https://www.skysports.com/watch/video/13628809/kilmarnock-2-1-falkirk-scottish-premiership-highlights",
-      "summary": "Watch Premiership highlights from Scottish Premiership match between Kilmarnock and Falkirk",
-      "publishedAt": "2026-12-31T00:21:00.000Z"
+      "title": "Archer out? Uncapped spinner in? How might England attack look in final Test?",
+      "link": "https://www.skysports.com/cricket/news/12040/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test",
+      "summary": "Could England really drop Jofra Archer for the Cape Town Test?",
+      "publishedAt": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Sky Sports - Football",
+      "sourceSlug": "sky-sports-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Littler expecting 'absolute best' from Cross in quarter-final clash",
+      "link": "https://www.skysports.com/darts/news/12040/13628632/luke-littler-expecting-absolute-best-from-rob-cross-in-world-darts-championship-quarter-final-match",
+      "summary": "Luke Littler says he is expecting \"the absolute best\" from Rob Cross in their quarter-final showdown at the World Darts Championship.",
+      "publishedAt": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Bruno Fernandes schrijft net geen geschiedenis, complimenten voor Rashford",
+      "link": "https://www.vi.nl/nieuws/bruno-fernandes-schrijft-net-geen-geschiedenis-complimenten-voor-rashford",
+      "summary": "Manchester United heeft 2026 met twee opeenvolgende overwinningen afgesloten. Na de zege op Nottingham Forest werd ook Sunderland verslagen , waardoor de ploeg van Mauricio Pochettino opklom van de laatste plaats naar plek vijftien.",
+      "publishedAt": "2026-12-31T06:40:23.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "BE",
+      "flag": "🇧🇪",
+      "title": "Brandon Mechele est encore loin de penser à arrêter et talonne Olivier Deschacht pour un record historique",
+      "link": "https://www.walfoot.be/news/2026-12-31/brandon-mechele-est-encore-loin-de-penser-a-arreter-et-talonne-olivier-deschacht-pour-un-record-historique",
+      "summary": "Ceux qui pensent que Brandon Mechele pense à la retraite se trompe. Le défenseur du Club de Bruges est encore loin d'en avoir fini avec le football et s'est fixé plusieurs objectifs ambitieux.",
+      "publishedAt": "2026-12-31T06:40:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Walfoot",
+      "sourceSlug": "walfoot",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "🎥 Chelsea s'est amusé : deuxième assist de la saison pour Roméo Lavia en Premier League",
+      "link": "https://www.walfoot.be/news/2026-12-31/-chelsea-sest-amuse-deuxieme-assist-de-la-saison-pour-romeo-lavia-en-premier-league",
+      "summary": "Manchester United a terminé l'année 2026 sur un 6/6 qui permet aux Red Devils de laisser la zone de relégation à quatre points. En haut du classement, Arsenal s'est repris après un partage et reste solide en tête. De son côté, Chelsea s'est amusé à Ipswich.",
+      "publishedAt": "2026-12-31T06:20:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbal International",
+      "sourceSlug": "voetbal-international",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "title": "Perr Schuurs: 'Ik mikte op de mooiste comeback ooit, dat is wel gelukt'",
+      "link": "https://www.vi.nl/pro/perr-schuurs-ik-mikte-op-de-mooiste-comeback-ooit-dat-is-wel-gelukt",
+      "summary": "Perr Schuurs kijkt eindelijk weer positief terug op een jaar. In 2026 maakte de 27-jarige Limburger na tweeënhalf jaar blessureleed zijn rentree, op een manier die bij menig voetballiefhebber nog op het netvlies staat. ‘Ik mikte op de mooiste comeback ooit. Dat is wel gelukt.’",
+      "publishedAt": "2026-12-31T06:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "De Cuyper is helemaal ontketend in Engeland, maar net dat zorgt voor één groot dilemma bij de Rode Duivels",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-31/de-cuyper-is-helemaal-ontketend-in-engeland-maar-net-dat-zorgt-voor-een-groot-dilemma-bij-de-rode-duivels",
+      "summary": "Brighton is momenteel in bloedvorm. En daar heeft een Belg een behoorlijk groot aandeel in. Met Maxim De Cuyper als een van de absolute smaakmakers ontpopt de kustploeg zich dit seizoen tot de revelatie van de Premier League. De Seagulls lijken voorlopig niet van plan om gas terug te nemen.",
+      "publishedAt": "2026-12-31T06:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "IT",
+      "flag": "🌍",
+      "title": "Diego Moreira blikt terug op Chelsea-periode: \"Ik kreeg niet de kans die ik verdiende\"",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-31/diego-moreira-blikt-terug-op-chelsea-periode-ik-kreeg-niet-de-kans-die-ik-verdiende",
+      "summary": "Voor Diego Moreira doorbrak bij AC Milan, kende hij ook een minder geslaagde passage bij Chelsea. De voormalige Belgische jeugdinternational voelt dat de Londense club onvoldoende in hem geloofde, al ziet hij die periode vandaag als een leerschool.",
+      "publishedAt": "2026-12-31T05:30:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "Voetbalkrant",
+      "sourceSlug": "voetbalkrant",
+      "country": "ES",
+      "flag": "🌍",
+      "title": "127 miljoen euro was nog maar het begin: Real Madrid pakt uit met waanzinnig contractvoorstel voor sterkhouder",
+      "link": "https://www.voetbalkrant.com/nieuws/2026-12-31/127-miljoen-euro-was-nog-maar-het-begin-real-madrid-pakt-uit-met-waanzinnig-contractvoorstel-voor-sterkhouder",
+      "summary": "Real Madrid en Jude Bellingham zouden een akkoord hebben bereikt over een contractverlenging. Volgens de Spaanse pers verbindt de Engelse international zich binnenkort tot 2032 aan De Koninklijke.",
+      "publishedAt": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "type": "rss",
+      "source": "The Guardian Football",
+      "sourceSlug": "the-guardian-football",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "link": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+      "summary": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochettino’s team to 15th place in the Premier League. It was Rashford’s second goal in consecutive matches, as United returned two Premier League victories in a row for the first time this season. The 29-year-old forward then set up Fernandes for the second goal; in United’s past four matches Rashford has now scored twice and registered three assists. Continue reading...",
+      "publishedAt": "2026-12-30T23:54:39.000Z"
     },
     {
       "type": "rss",
@@ -22,17 +220,6 @@
       "link": "https://www.skysports.com/watch/video/13628806/what-a-way-to-end-2026-ryan-joyce-beats-dave-chisnall-in-ally-pally-thriller",
       "summary": "Highlights of Ryan Joyce against Dave Chisnall in a thriller at Ally Pally!",
       "publishedAt": "2026-12-30T23:52:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Penaltykiller Reus redt Hearts, Esselink trefzeker tegen Celtic",
-      "link": "https://www.vi.nl/nieuws/penaltykiller-reus-redt-hearts-esselink-trefzeker-tegen-celtic",
-      "summary": "Rangers FC gaat als koploper van de Schotse Premiership het nieuwe jaar tegemoet. De ploeg van Derek McInness won woensdag zonder moeite van Dundee FC. Bij Hearts voorkwam de Nederlandse doelman Beau Reus een nederlaag tegen St. Johnstone, terwijl Bert Esselink trefzeker was bij Dundee United. Dat leverde zijn ploeg geen stunt op tegen Celtic.",
-      "publishedAt": "2026-12-30T23:21:27.000Z"
     },
     {
       "type": "rss",
@@ -58,17 +245,6 @@
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Pochettino prijst 'een van de beste middenvelders ter wereld' Mainoo de hemel in",
-      "link": "https://www.vi.nl/nieuws/pochettino-prijst-een-van-de-beste-middenvelders-ter-wereld-mainoo-de-hemel-in",
-      "summary": "Als het aan Mauricio Pochettino ligt, behoort Kobbie Mainoo tot de beste middenvelders ter wereld. De manager van Manchester United prees zijn speler de hemel in na de zorgeloze zege op Sunderland.",
-      "publishedAt": "2026-12-30T22:46:30.000Z"
-    },
-    {
-      "type": "rss",
       "source": "BBC Sport - Football",
       "sourceSlug": "bbc-sport-football",
       "country": "UK",
@@ -88,17 +264,6 @@
       "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
       "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
       "publishedAt": "2026-12-30T22:36:52.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "NL",
-      "flag": "🇳🇱",
-      "title": "Ebuehi traint mee bij FC Twente, FC Volendam verwelkomt Hesp",
-      "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transfers-en-geruchten-in-nederland-eredivisie-en-kkd",
-      "summary": "De transfermarkt is gesloten, maar nieuws is er altijd. In dit blog blijf je op de hoogte van alle transfers en transfergeruchten bij en rond clubs in de Eredivisie en de Keuken Kampioen Divisie. Bekijk hier ons blog voor de transferperikelen in het buitenland .",
-      "publishedAt": "2026-12-30T22:31:07.000Z"
     },
     {
       "type": "rss",
@@ -135,17 +300,6 @@
     },
     {
       "type": "rss",
-      "source": "Voetbal International",
-      "sourceSlug": "voetbal-international",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Aston Villa kan recordreeks niet evenaren in Premier League",
-      "link": "https://www.vi.nl/nieuws/vi-live-bomvol-engels-programma-met-arsenal-man-utd-liverpool-en-chelsea",
-      "summary": "Woensdag stond de laatste Premier League-dag van 2026 op het programma. Er was weer genoeg te genieten met onder meer Arsenal, Manchester United, Newcastle United, Aston Villa en Liverpool in actie. Lees hieronder alles rustig terug in onze VI Live.",
-      "publishedAt": "2026-12-30T22:25:00.000Z"
-    },
-    {
-      "type": "rss",
       "source": "The Guardian Football",
       "sourceSlug": "the-guardian-football",
       "country": "UK",
@@ -154,28 +308,6 @@
       "link": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
       "summary": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’Neil, Ipswich’s managerial vacancy remains open. After Anthony Barry turned down the opportunity, advanced talks with Carlos Corberán are still yet to bear fruit. “Probably at this point, it’s a short turnaround,” Aluko said when asked if he will take the team for the match against Arsenal on Saturday. Continue reading...",
       "publishedAt": "2026-12-30T22:23:23.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-      "link": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
-      "summary": "Manchester United are up to 15th after registering a second consecutive league win for the first time this season. Their hero again was Marcus Rashford who, after striking on Sunday in the 2-0 victory against Nottingham Forest, scored the opener on Wednesday night and assisted Bruno Fernandes’s goal in the second half. Mauricio Pochettino’s impressive unit could even afford a missed Fernandes penalty against Sunderland who, like Forest, were held in a chokehold for large periods of the contest. Continue reading...",
-      "publishedAt": "2026-12-30T22:03:33.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "The Guardian Football",
-      "sourceSlug": "the-guardian-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
-      "link": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
-      "summary": "Weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late. Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously underestimated Forest’s resilience and rather fell apart after Oliver Glasner’s team began the second half with two quick goals from Liam Delap and Morgan Gibbs-White. Continue reading...",
-      "publishedAt": "2026-12-30T21:48:05.000Z"
     },
     {
       "type": "rss",
@@ -198,138 +330,6 @@
       "link": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453",
       "summary": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
       "publishedAt": "2026-12-30T21:35:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
-      "link": "https://www.skysports.com/football/st-johnstone-vs-hearts/report/558458",
-      "summary": "Hearts goalkeeper Beau Reus made a late penalty save to deny St Johnstone's Josh Campbell in a 0-0 draw at McDiarmid Park.",
-      "publishedAt": "2026-12-30T21:35:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Tom Saintfiet staat voor straffe uitdaging: Belg kan bondscoach worden van Afrikaanse grootmacht",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-30/tom-saintfiet-staat-voor-straffe-uitdaging-belg-kan-bondscoach-worden-van-afrikaanse-grootmacht",
-      "summary": "Tom Saintfiet staat mogelijk voor een nieuw avontuur als bondscoach in Afrika. Onze landgenoot zou de nieuwe trainer van Ghana worden. Daar wacht hem meteen een stevige opdracht: de Black Stars opnieuw naar de Afrika Cup loodsen, nadat ze de vorige editie moesten missen.",
-      "publishedAt": "2026-12-30T10:30:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "FR",
-      "flag": "🌍",
-      "title": "Benito Raman a-t-il encore un avenir en Belgique ? Un club y aurait songé !",
-      "link": "https://www.walfoot.be/news/2026-12-30/benito-raman-a-t-il-encore-un-avenir-en-belgique-un-club-y-aurait-songe-",
-      "summary": "Benito Raman est actuellement sans club, et en attente du verdict dans l'affaire de paris qui le concerne et pour laquelle il risque gros. Mais l'un de ses anciens clubs continue de voir avant tout ses qualités et aurait envisagé de lui tendre la main.",
-      "publishedAt": "2026-12-30T10:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "🎥 Manchester United lijkt eindelijk uit het dal te kruipen, ook Arsenal doet gouden zaken dankzij Tzolis",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-30/-manchester-united-lijkt-eindelijk-uit-het-dal-te-kruipen-ook-arsenal-doet-gouden-zaken-dankzij-tzolis",
-      "summary": "Manchester United kan met een goed gevoel richting 2027. De ploeg van Senne Lammens won met 2-0 van Sunderland en boekte zo een tweede overwinning op rij. Ook Arsenal deed uitstekende zaken. De koploper won op bezoek bij Fulham en vergroot zo zijn voorsprong op Manchester City.",
-      "publishedAt": "2026-12-30T10:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Opvallende beslissing bij Anderlecht: paars-wit gooit winterplannen helemaal om",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-30/opvallende-beslissing-bij-anderlecht-paars-wit-gooit-winterplannen-helemaal-om",
-      "summary": "De spelers genieten momenteel van vakantie, maar begin januari start RSC Anderlecht opnieuw met de voorbereiding. Over de winterstage was nog geen beslissing gevallen, al is die kogel nu wel door de kerk.",
-      "publishedAt": "2026-12-30T09:40:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Le cauchemar s'éloigne pour Manchester United, Tzolis buteur avec Arsenal qui gagne à nouveau",
-      "link": "https://www.walfoot.be/news/2026-12-30/le-cauchemar-seloigne-pour-manchester-united-tzolis-buteur-avec-arsenal-qui-gagne-a-nouveau",
-      "summary": "Manchester United a terminé l'année 2026 sur un 6/6 qui permet aux Red Devils de laisser la zone de relégation à quatre points. En haut du classement, Arsenal s'est repris après un partage et reste solide en tête.",
-      "publishedAt": "2026-12-30T09:36:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Le départ de Schreuder pour Bruges pourrait aussi avoir des conséquences pour Nicky Hayen",
-      "link": "https://www.walfoot.be/news/2026-12-30/le-depart-de-schreuder-pour-bruges-pourrait-aussi-avoir-des-consequences-pour-nicky-hayen",
-      "summary": "Le carrousel des entraîneurs tourne à plein régime. Alfred Schreuder va prendre les commandes du Club de Bruges, mais son départ de Kasimpasa pourrait avoir des conséquences pour un autre entraîneur belge. Le club turc aurait en effet inscrit Nicky Hayen sur sa liste comme possible successeur.",
-      "publishedAt": "2026-12-30T09:20:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Mark van Bommel duikt op bij Manchester United en daar zit een opvallend transferverhaal achter",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-30/mark-van-bommel-duikt-op-bij-manchester-united-en-daar-zit-een-opvallend-transferverhaal-achter",
-      "summary": "Manchester United ontvangt momenteel Sunderland op Old Trafford. Een opvallende gast op de tribune is Mark van Bommel. De bondscoach van de Rode Duivels is er niet alleen om enkele Belgische internationals aan het werk te zien. Ook zijn zoon Ruben staat mogelijk in de belangstelling van de Engelse grootmacht. Dat maakt het bezoek van de Nederlander extra interessant.",
-      "publishedAt": "2026-12-30T09:20:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Anderlecht a pris une décision concernant son stage hivernal !",
-      "link": "https://www.walfoot.be/news/2026-12-30/anderlecht-a-pris-une-decision-concernant-son-stage-hivernal-",
-      "summary": "Alors que les joueurs sont en vacances et que la préparation hivernale commencera dès leur retour au début de l'année nouvelle, le RSC Anderlecht n'avait toujours pas pris de décision concernant son stage hivernal. C'est désormais chose faite.",
-      "publishedAt": "2026-12-30T09:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Voetbalkrant",
-      "sourceSlug": "voetbalkrant",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "Overstap Schreuder naar Club Brugge heeft mogelijk ook grote gevolgen voor Nicky Hayen",
-      "link": "https://www.voetbalkrant.com/nieuws/2026-12-30/overstap-schreuder-naar-club-brugge-heeft-mogelijk-ook-grote-gevolgen-voor-nicky-hayen",
-      "summary": "Het trainerscarrouselletje draait op volle toeren. Alfred Schreuder gaat aan de slag bij Club Brugge, maar zijn vertrek bij Kasimpasa kan weleens een opvallend Belgisch staartje krijgen. De Turkse eersteklasser heeft namelijk Nicky Hayen op het lijstje staan als mogelijke opvolger.",
-      "publishedAt": "2026-12-30T09:00:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Walfoot",
-      "sourceSlug": "walfoot",
-      "country": "BE",
-      "flag": "🇧🇪",
-      "title": "L’Ajax a une option pour \"empêcher\" Lommel de conserver sa pépite, prêtée avec option d'achat",
-      "link": "https://www.walfoot.be/news/2026-12-30/lajax-a-une-option-pour-empecher-lommel-de-conserver-sa-pepite-pretee-avec-option-dachat",
-      "summary": "Don-Angelo Konadu s’est pleinement révélé au SK Lommel. L’attaquant de vingt ans est prêté par l’Ajax et démontre en Belgique tout son sens du but. Si Lommel venait à lever l’option d’achat inscrite dans son contrat, l’Ajax disposerait toutefois d’un plan surprenant.",
-      "publishedAt": "2026-12-30T08:30:00.000Z"
-    },
-    {
-      "type": "rss",
-      "source": "Sky Sports - Football",
-      "sourceSlug": "sky-sports-football",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "title": "Hits and misses: Rashford emerges as Poch's main man",
-      "link": "https://www.skysports.com/football/news/12040/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
-      "summary": "",
-      "publishedAt": "2026-12-29T23:00:00.000Z"
     }
   ]
 }
